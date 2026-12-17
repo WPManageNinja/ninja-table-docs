@@ -10,16 +10,16 @@ A **Ninja Tables JSON** file holds a whole table: its title, description, column
 ## Import a Ninja Tables JSON file
 
 1. In Ninja Tables, click **Import** in the top bar.
-2. Under **1. What Are You Importing?**, choose **Ninja Tables JSON** ("From another site. Keeps design & settings.").
+2. Under **1. What Are You Importing?**, choose **Ninja Tables JSON** under **Exported from Ninja Tables**.
 3. Under **2. Choose the File**, click the upload area to choose your JSON file, or drag and drop it there.
-4. Check the **Rendering engine**. DataTables is selected by default; choose FooTable if you prefer. Switching engine keeps the file you picked.
+4. Check the **Engine**. DataTables is selected at first; choose FooTable if you prefer. Switching engine keeps the file you picked.
 5. Click **Import**.
 
 ![Import screen with the Ninja Tables JSON option selected](/images/import-export/import-ninja-tables-json/1.-Import-Screen-With-The-Ninja-Tables.webp)
 
 Ninja Tables creates a new table from the file and opens it in the editor. The table keeps the title, columns, rows, design and settings it had when it was exported. The engine you pick on the Import screen is the one the new table uses.
 
-You can also import a Ninja Tables JSON file from **Create Table** › **Upload a file**. Ninja Tables picks the file type from the file name; check that **File type** shows **JSON - Exported From Ninja Tables**.
+You can also import a Ninja Tables JSON file from **Create Table** › **Upload a File**. Ninja Tables picks the file type from the file name; check that **File type** shows **JSON - Exported From Ninja Tables**.
 
 If the file isn't a Ninja Tables export, the import stops with "Please upload a JSON file exported from Ninja Tables". Choose **JSON** instead if it is a plain list of rows.
 
@@ -32,7 +32,7 @@ The **DataTables** engine only accepts tables whose rows are stored in Ninja Tab
 A file exported from a Drag & Drop table needs its own option:
 
 1. Click **Import** in the top bar.
-2. Choose **Exported from Drag & Drop** ("JSON or CSV from a Drag & Drop table.").
+2. Choose **Drag & Drop Table** under **Exported from Ninja Tables**.
 3. Choose the file and click **Import**.
 
 The new Drag & Drop table opens in the builder. Save it once there before you embed it on a page.

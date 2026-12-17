@@ -12,16 +12,16 @@ To add rows to a table you already have, see [Import rows into an existing table
 ## Import from the Import screen
 
 1. In Ninja Tables, click **Import** in the top bar. The WordPress menu item **Ninja Tables** › **Import** opens the same screen.
-2. Under **1. What Are You Importing?**, pick the file type:
+2. Under **1. What Are You Importing?**, pick the file type. The choices are in two groups, **Spreadsheet or data file** and **Exported from Ninja Tables**:
    - **CSV**: from Excel, Google Sheets or Numbers.
-   - **Excel (.xlsx)**: the first sheet is imported.
+   - **Excel**: an `.xlsx` file. The first sheet is imported.
    - **JSON**: a list of rows (objects or arrays). The field names of the first row become the columns.
    - **Ninja Tables JSON**: a table exported from Ninja Tables, with its design and settings. See [Import a Ninja Tables JSON file](/guide/import-export/import-ninja-tables-json).
-   - **Exported from Drag & Drop**: a JSON or CSV file exported from a Drag & Drop table.
+   - **Drag & Drop Table**: a JSON or CSV file exported from a Drag & Drop table.
 
-   For **CSV**, **Excel (.xlsx)** and **JSON**, a download button (**Sample CSV**, **Sample Excel** or **Sample JSON**) gives you `ninja-tables-sample.csv`, `.xlsx` or `.json`, an example with the columns Name, Role, Department and Location.
+   For **CSV**, **Excel** and **JSON**, a download button (**Sample CSV**, **Sample Excel** or **Sample JSON**) gives you `ninja-tables-sample.csv`, `.xlsx` or `.json`, an example with the columns Name, Role, Department and Location.
 3. Under **2. Choose the File**, click the upload area to choose your file, or drag and drop it there. The area shows the largest file your server accepts, for example "Up to 300 MB here". A card with the file name and size confirms your choice, and its bin icon removes it.
-4. Pick the **Rendering engine**: **DataTables** (recommended, the default) or **FooTable** (light, good for small tables). The engine can't be changed after the table is created, so see [choose an engine](/guide/creating-tables/choose-table-engine) if you're unsure. Switching engine keeps the file you picked. The engine choice is hidden for **Exported from Drag & Drop**.
+4. Pick the **Engine**: **DataTables** (recommended, the default) or **FooTable** (light, good for small tables). The engine can't be changed after the table is created, so see [choose an engine](/guide/creating-tables/choose-table-engine) if you're unsure. Switching engine keeps the file you picked. The engine choice is hidden for **Drag & Drop Table**.
 5. For a CSV file, turn on **Convert to UTF-8** only if accented characters arrive garbled. See [Tips for a clean import](#tips-for-a-clean-import).
 6. Click **Import**.
 
@@ -29,24 +29,24 @@ To add rows to a table you already have, see [Import rows into an existing table
 
 Ninja Tables creates the table, imports the rows and opens the new table in the editor. A table imported from a CSV or Excel file is named after the file, including the `.csv` or `.xlsx` ending. A table imported from a plain **JSON** file is named **Temporary table name**, with the description **Temporary table description**. You can rename either one with the pencil next to its name; see [Table title, caption and description](/guide/table-management/table-title-description-settings).
 
-The **Create from Scratch Instead** button at the top of the screen opens the **Create a table** screen if you change your mind.
+The **Create from Scratch Instead** button at the top of the screen opens the **Create a Table** screen if you change your mind.
 
 ## Import from the Create a table screen
 
 You can also import while creating a table:
 
 1. Click **Create Table** in the top bar.
-2. Click **Upload a file** under **Start from scratch**. You can also drag your file anywhere onto the Create a table screen.
-3. Enter a **Table name** (optional; the file name is used if you leave it empty) and a **Description** if you like.
+2. Click **Upload a File** under **Start From Scratch**. You can also drag your file anywhere onto the Create a table screen.
+3. Enter a **Table Name** (optional; the file name is used if you leave it empty) and a **Description** if you like.
 4. Choose the file. Ninja Tables picks the **File type** from the file name; change it if it's wrong. The choices are **CSV - Comma-separated values**, **Excel - spreadsheet (.xlsx)**, **JSON - JavaScript Object Notation** and **JSON - Exported From Ninja Tables**.
-5. Check the engine line. It reads **Engine: DataTables (recommended)**; click **Change** to pick FooTable instead.
-6. Click **Create table**.
+5. Pick the **Engine**: **DataTables** (recommended) or **FooTable**.
+6. Click **Create Table**.
 
-![Upload a file panel with the file, File type and engine line](/images/import-export/import-table-data-csv/2.-Upload-A-File-Panel.webp)
+![Upload a file panel with the file, File type and Engine choice](/images/import-export/import-table-data-csv/2.-Upload-A-File-Panel.webp)
 
 ## Import an Excel (.xlsx) file
 
-You can import an Excel workbook directly, without converting it to CSV first. Choose **Excel (.xlsx)** on the Import screen, or use the **Upload a file** tile.
+You can import an Excel workbook directly, without converting it to CSV first. Choose **Excel** on the Import screen, or use the **Upload a File** tile.
 
 - **Only the first sheet is imported.** Move the data you want onto the first sheet, or save it as its own workbook.
 - The first row is used as the column names.

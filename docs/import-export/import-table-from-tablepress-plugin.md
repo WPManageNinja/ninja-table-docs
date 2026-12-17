@@ -1,11 +1,11 @@
 ---
 title: "Import Table from TablePress Plugin"
-description: "Move tables from TablePress or Data Tables Generator by Supsystic into Ninja Tables with one click from the Import screen."
+description: "Move tables from TablePress or Data Tables Generator by Supsystic into Ninja Tables, one at a time or all at once, from the Import screen."
 ---
 
 # Import Table from TablePress Plugin
 
-If you've built tables with **TablePress** or **Data Tables Generator by Supsystic**, you can bring them into Ninja Tables without exporting files. The **Import from Another Plugin** card on the Import screen lists the tables it finds and imports each one with a click.
+If you've built tables with **TablePress** or **Data Tables Generator by Supsystic**, you can bring them into Ninja Tables without exporting files. The **Import from Another Plugin** card on the Import screen finds them, and you can import one table or many at once. Your original tables stay untouched.
 
 ## Before you start
 
@@ -21,12 +21,14 @@ The other plugin must be installed and active on the same site, with at least on
   blocked: TablePress is not installed on the demo site
 -->
 
-## Import a table
+## Import your tables
 
 1. In Ninja Tables, click **Import** in the top bar.
-2. Find the **Import from Another Plugin** card on the right. When a supported plugin is active, it says **We found TablePress on this site** (or the Supsystic plugin) with a **Detected** badge, and lists that plugin's tables.
-3. Click **Import** next to the table you want. The button reads **Importing...** while it works, and only one table imports at a time.
-4. When it's done, the row shows an **Imported** badge. Click **View** to open the new table in Ninja Tables.
+2. Find the **Import from Another Plugin** card on the right. It lists each plugin it found, with the number of tables and how many you already imported.
+3. Click **Import tables** next to the plugin. A panel opens with its tables. Use the search box or the filters to find the ones you need.
+4. Pick the **Engine** for the new tables: **DataTables** or **FooTable**. You can't change it later, see [choose an engine](/guide/creating-tables/choose-table-engine).
+5. Click **Import** next to one table, or tick several and use the import button at the bottom of the panel.
+6. When a table is done, it shows an **Imported** badge. Click **View** to open it in Ninja Tables.
 
 <!-- TODO(screenshot): import-table-from-tablepress-plugin-2
   screen: Ninja Tables › Import › Import from another plugin
@@ -38,15 +40,14 @@ The other plugin must be installed and active on the same site, with at least on
   blocked: TablePress is not installed on the demo site
 -->
 
-Repeat for each table. Tables you've already imported keep the **Imported** badge with a **View** button, so you can tell them apart.
+Tables you imported before keep the **Imported** badge. To import one again as a new table, open its **⋮** menu and click **Import as new table**. If a table shows **Failed**, click **Retry**.
 
-If no supported plugin is active, the card says **No other table plugin was found on this site**. If a plugin is found but has no tables, the card says you don't have any tables in it.
+If no supported plugin is active, the card says **No other table plugin was found on this site**.
 
 ## After importing
 
 The imported table is a normal Ninja Tables table with its own columns and rows. Its name is the original name followed by "(Imported From Table Press)", or "(Imported From Supsystic Table)" for Supsystic tables. You can rename it in its [table details](/guide/table-management/table-title-description-settings).
 
-- Imported tables use the FooTable engine, and the engine can't be changed afterwards.
 - The table's first row becomes the column names. If a TablePress table has its header row turned off, the columns are named **Ninja Column 1**, **Ninja Column 2** and so on.
 - Rows that have a different number of cells than the header row are skipped.
 - The table description is set to "Temporary table description" until you change it.

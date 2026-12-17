@@ -43,7 +43,7 @@ Don't deactivate or delete the free **Ninja Tables** plugin. Ninja Tables Pro do
 
 ## Activate your license key
 
-Activating the license gives you automatic updates and support. Until you activate it, the WordPress admin menu under **Ninja Tables** shows an **Activate License** link (or **Renew License** if your license has expired).
+Activating the license gives you automatic updates and support. Until you activate it, the WordPress admin menu under **Ninja Tables** shows an **Activate License** link (or **Renew license** if your license has expired).
 
 1. Copy your license key from your WPManageNinja account dashboard.
 2. In Ninja Tables, click the **gear** icon in the top bar to open **Settings**, then click **License**. The **Activate License** menu link opens the same screen.
