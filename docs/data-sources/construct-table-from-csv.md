@@ -32,7 +32,7 @@ The tile is called **Remote CSV / JSON**, but today it reads **CSV files only**.
 7. Under **Select entry fields**, keep the columns you want. Every column starts ticked. Untick the ones you don't need, or use the checkbox next to the **Select entry fields** title to tick or untick them all. A long list also gets a search box. If no columns are found, you see "No columns found at that URL." under the address field.
 8. Click **Create Table**.
 
-![Remote CSV drawer step 1 with the Data source URL field](/images/data-sources/construct-table-csv/1.-Remote-CSV-Drawer-Step-1.webp)
+![Remote CSV drawer step 1 with the CSV File URL field](/images/data-sources/construct-table-csv/1.-Remote-CSV-Drawer-Step-1.webp)
 
 ![Remote CSV drawer with DataTables selected and a Sync Interval list](/images/data-sources/construct-table-csv/2.-Remote-CSV-Drawer-With-DataTables-Selected.webp)
 

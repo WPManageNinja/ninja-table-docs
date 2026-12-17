@@ -15,7 +15,7 @@ You need FluentCart active. If it isn't, the **FluentCart Products** drawer tell
 2. Enter a **Table Name**, such as "Men's Shoes". It starts as "FluentCart products".
 3. Pick the products to show from the **Product Category** and **Product Brands** lists. Leave a list empty to show products from all of its items.
 4. Turn on **Hide out of stock items** to leave out products with no stock.
-5. Set **Initial Order By**. It starts on **Default order**. Choose Product Title, Date, Price or Stock to sort, then pick **A → Z** or **Z → A** (**Z → A** is preselected). Visitors can still sort the table by any column.
+5. Set **Initial Order By**. Choose Product Title, Date, Price or Stock to sort, then pick **A → Z** or **Z → A**. Leave it unset to keep the default order. Visitors can still sort the table by any column.
 6. Pick the **Engine**: **DataTables** (recommended) or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
 7. Click **Create Table**.
 

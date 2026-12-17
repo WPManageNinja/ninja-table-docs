@@ -1,6 +1,6 @@
 ---
 title: "Row and Column Calculation"
-description: "Add up values across a row with a Transform value formula, or total a column with a custom JavaScript snippet."
+description: "Add up values across a row with a Transform value formula, or show a total under a column with the Totals Row."
 ---
 
 # Row and Column Calculation
@@ -33,15 +33,17 @@ Other functions work the same way, such as `AVERAGE`, `ROUND` and `IF`. Use `NUM
 
 ## Column calculation (Pro)
 
-Column totals use a small script in the table's **Custom JS**, a Pro feature. It adds a total row at the bottom of the table.
+The **Totals Row** shows the sum, average, lowest, highest or count of a number column at the bottom of the table. It needs no code.
 
-1. Copy the JavaScript from this [GitHub gist](https://gist.github.com/reachkamrul/11e6e60d4aa113abe81586367cc27b77).
-2. Go to **Ninja Tables** › **Tables** › your table › **Custom CSS/JS** and switch to **JavaScript**. Paste the code.
-3. Near the top of the code, in the line `var myClasses= "..."`, enter the **Column key** of the column you want to total. To total several columns, separate their keys with commas. You can find a column's key in **Table Rows** › column header gear › **Column settings** › **Basic**.
-4. Click **Save** at the top right.
+1. Open the table and go to **Table Design** › **Features**.
+2. Turn on **Totals Row** and open the section.
+3. Pick **Sum**, or another total, for each column.
+4. Click **Save**.
 
-![Custom JS editor with the column total script](/images/table-management/row-column-data-calculation/3.-Custom-JS-Editor-With-The-Column.webp)
+![A sales table on the site with a totals row at the bottom](/images/styling-design/totals-row/2.-Table-With-A-Totals-Row.webp)
 
-Preview the table. Each column you listed now shows its total at the bottom.
+See [Totals Row](/guide/styling-design/totals-row) for every option.
 
-![Table with a total row under the numeric columns](/images/table-management/row-column-data-calculation/4.-Table-With-A-Total-Row-Under.webp)
+::: tip Already using the JavaScript snippet?
+Before version 5.5.4, column totals needed a script in **Custom CSS/JS**. If your table still has it, remove the script before you turn on **Totals Row**, or the table shows two total rows.
+:::

@@ -29,15 +29,11 @@ Global Appearance, General and Permissions each have one **Save settings** at th
 
 The card is titled **Global Appearance Settings**. New tables start with these settings. Existing tables aren't changed, and every table can still be adjusted in its own **Table Design** tab.
 
-- **Default Table Color**: the color scheme for new tables. Choose from Default, White, Red, Orange, Yellow, Olive, Green, Teal, Blue, Violet, Purple, Pink, Grey or Black.
-- **Default Styling Library**: **Semantic UI** (default), **Bootstrap 4** or **Bootstrap 3**. Semantic UI suits most sites; pick Bootstrap only if your theme already uses it. Below it, a list of switches changes with the library you pick:
-  - Semantic UI: Single Line Cells, Fixed Layout, Hover Rows, Bordered Table, Hide Horizontal Borders, Hide Vertical Borders, Striped Rows, Compact Table and Vertically Centered Table Cell Contents.
-  - Bootstrap 4: Striped Rows, Bordered Table, Hide Horizontal Borders, Hide Vertical Borders, Hover Rows, Small Table and Vertically Centered Table Cell Contents.
-  - Bootstrap 3: the same as Bootstrap 4, with Condensed Table in place of Small Table.
-  - On a new site, **Striped Rows** and **Vertically Centered Table Cell Contents** start switched on until you save your own defaults.
-- **Default Font setting**: **Font family** (**Inherit from theme** by default, or a generic family such as serif or monospace) and **Font size** from 1 to 50 (14 by default).
-- **Show**: **Table title**, **Table description** and **Hide all borders**. All three are off by default.
-- **Default Features**: **Search box** and **Sorting** (both on by default), **Default Pagination settings** (**Pages** or **Show all rows**; **Pages** by default) and **Rows per page** (20 by default; hidden when you choose **Show all rows**).
+- **Styling**: the style library, row and border switches, border width, font, title and header row.
+- **Features**: search, sorting, pagination, responsive options, sticky header and column (Pro), and row details.
+- **Colors**: a ready-made color scheme, or your own colors (Pro).
+
+Every option is explained in [Default Design for New Tables](/guide/styling-design/use-design-as-default).
 
 Click **Save settings** when you're done.
 
@@ -65,10 +61,10 @@ In the free version this section shows **Permissions are a Pro feature** with an
 
 ## Performance
 
-The card is titled **Clear caches**. Ninja Tables caches tables so pages stay fast. If a table on your site shows old data, clear the caches here:
+The card is titled **Clear Caches**. Ninja Tables caches tables so pages stay fast. If a table on your site shows old data, clear the caches here:
 
-- **Clear table cache** rebuilds every table the next time it's viewed.
-- **Clear external caches** asks the popular caching plugins on your site to flush their caches too.
+- **Clear Table Cache** rebuilds every table the next time it's viewed.
+- **Clear External Caches** asks the popular caching plugins on your site to flush their caches too.
 
 See [Clear caches](/guide/table-management/clear-table-cache).
 

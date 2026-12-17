@@ -11,9 +11,9 @@ Ninja Tables caches each table's data so pages load fast. If a table on your sit
 
 1. In Ninja Tables, click the **gear** icon in the top bar to open **Settings**.
 2. Click **Performance**.
-3. Under **Clear caches**, click the button you need:
-   - **Clear table cache** (labelled **Ninja Tables cache**): clears the saved row data, saved HTML and fetched outside data (Google Sheets, Remote CSV) of every table. Each table is rebuilt the next time someone views it.
-   - **Clear external caches** (labelled **Caching plugins**): asks the caching plugins on your site to flush their page caches too.
+3. Under **Clear Caches**, click the button you need:
+   - **Clear Table Cache** (labelled **Ninja Tables cache**): clears the saved row data, saved HTML and fetched outside data (Google Sheets, Remote CSV) of every table. Each table is rebuilt the next time someone views it.
+   - **Clear External Caches** (labelled **Caching plugins**): asks the caching plugins on your site to flush their page caches too.
 
 A message confirms when the cache has been cleared: "Table cache successfully cleared" or "All caches successfully cleared". Reload the page with the table to check it.
 
@@ -30,7 +30,7 @@ Ninja Tables usually clears a table's cache by itself when you change its rows o
 
 ### Caching plugins that Clear external caches supports
 
-When they're active, **Clear external caches** asks these to flush:
+When they're active, **Clear External Caches** asks these to flush:
 
 - LiteSpeed Cache
 - Nginx Helper
@@ -56,5 +56,5 @@ Each table also has its own cache options in **Table Configuration** › **Cachi
 See [Engine, rendering and caching](/guide/table-settings/table-rendering-settings) for the full list.
 
 ::: tip
-A Google Sheets or Remote CSV table on FooTable shows changes from its source only after its caching interval has passed. To see a change straight away, click **Clear table cache**. On DataTables, these tables keep a synced copy that updates on its own schedule instead; see [Google Sheets & CSV auto sync](/guide/data-sources/google-sheets-csv-auto-sync).
+A Google Sheets or Remote CSV table on FooTable shows changes from its source only after its caching interval has passed. To see a change straight away, click **Clear Table Cache**. On DataTables, these tables keep a synced copy that updates on its own schedule instead; see [Google Sheets & CSV auto sync](/guide/data-sources/google-sheets-csv-auto-sync).
 :::

@@ -9,8 +9,8 @@ description: "Let shoppers tick several products in a WooCommerce or FluentCart 
 
 Both features work in:
 
-- **WooCommerce products** tables (Pro). See [WooCommerce integration](/guide/data-sources/woocommerce-integration).
-- **FluentCart products** tables (Free). See [FluentCart integration](/guide/data-sources/fluentcart-integration).
+- **WooCommerce Products** tables (Pro). See [WooCommerce integration](/guide/data-sources/woocommerce-integration).
+- **FluentCart Products** tables (Free). See [FluentCart integration](/guide/data-sources/fluentcart-integration).
 
 ## Turn on bulk actions
 
@@ -30,7 +30,7 @@ Both features work in:
   blocked: needs a demo WooCommerce store: only 2 placeholder products (lorem-ipsum tags) exist and no saved demo Woo table, so no natural drawer or front-end shot; the only existing Woo tables are DOCTEST-titled
 -->
 
-The table now has a checkbox column at the start, with a checkbox in the header to select all rows, and a **Bulk Actions** menu with an **Apply** button above the table. The menu has two choices: **Add to Cart** and **Compare Products**.
+The table now has a checkbox column at the start, with a checkbox in the header to select all rows, and a **Bulk actions** menu with an **Apply** button above the table. The menu has two choices: **Add to Cart** and **Compare Products**.
 
 <!-- TODO(screenshot): woocommerce-product-comparison-bulk-add-to-cart-2
   screen: Tables › DOCTEST woo › Preview
@@ -47,7 +47,7 @@ The table now has a checkbox column at the start, with a checkbox in the header 
 ### Add several products to the cart
 
 1. Tick the products to buy.
-2. In the **Bulk Actions** menu, choose **Add to Cart**.
+2. In the **Bulk actions** menu, choose **Add to Cart**.
 3. Click **Apply**. All selected products are added to the cart.
 
 The cart summary around the table updates, if you turned on the cart details in **Appearance**. If some products can't be added, for example because one is out of stock, the shopper sees a message such as "2 of 3 products added to cart. Could not add: Product name", and the others are still added.
@@ -55,7 +55,7 @@ The cart summary around the table updates, if you turned on the cart details in 
 ### Compare products
 
 1. Tick two to five products.
-2. In the **Bulk Actions** menu, choose **Compare Products**.
+2. In the **Bulk actions** menu, choose **Compare Products**.
 3. Click **Apply**.
 
 A pop-up shows the selected products side by side: one column per product, with the product title at the top and one row for each table column that has a value. Add to cart buttons stay available inside the pop-up. Click **Close**, click outside the pop-up or press Esc to return to the table.

@@ -9,7 +9,7 @@ Every table has a **title**, and can also have a **caption** and a **description
 
 ## Set the title and description when you create a table
 
-On the [Create a table](/guide/creating-tables/table-types-overview) screen, every panel starts with a **Table name** field. For a Default table it's required. When you upload a file you can leave it empty, and the file name is used.
+On the [Create a table](/guide/creating-tables/table-types-overview) screen, every panel starts with a **Table Name** field. For a Default table it's required. When you upload a file you can leave it empty, and the file name is used.
 
 The Default table and Upload a file panels also have a **Description** field. Its editor lets you add bold and italic text, colors, lists, links and media.
 

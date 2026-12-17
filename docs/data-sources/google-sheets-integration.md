@@ -53,7 +53,7 @@ Ninja Tables reads sheets that are published to the web.
 7. Under **Select entry fields**, tick the columns you want in the table, or use **Select all**.
 8. Click **Create Table**.
 
-![Google Sheets drawer step 1 with the Data source URL field](/images/data-sources/google-sheets-integration/2.-Google-Sheets-Drawer-Step-1.webp)
+![Google Sheets drawer step 1 with the Google Sheet CSV URL field](/images/data-sources/google-sheets-integration/2.-Google-Sheets-Drawer-Step-1.webp)
 
 ![Google Sheets drawer with DataTables selected and a Sync Interval list](/images/data-sources/google-sheets-integration/3.-Google-Sheets-Drawer-With-DataTables-Selected.webp)
 

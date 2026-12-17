@@ -11,7 +11,7 @@ The **Tables list** is the home screen of Ninja Tables. It shows every table on 
 
 On a fresh install the list shows the guided setup, a short wizard that helps you create your first table. See [Onboarding](/guide/getting-started/ninja-tables-onboarding). If you click **Skip setup**, the list shows **You don't have any tables yet** with two buttons:
 
-- **Create a table** opens the Create a table screen. See [Choose a table type](/guide/creating-tables/table-types-overview).
+- **Create a Table** opens the Create a table screen. See [Choose a table type](/guide/creating-tables/table-types-overview).
 - **Import** opens the Import screen.
 
 **Use the guided setup instead** brings the wizard back. Ninja Tables remembers that you skipped it in your browser only, so clearing your browser data shows the wizard again.
@@ -61,7 +61,7 @@ Hover over **Used on** to see the list of posts and pages that embed the table, 
 
 ## Find a table
 
-- **Filter by source**: the pills at the top switch between **All**, **Default**, **Connected sources** and **Drag & Drop**, with a count for each.
+- **Filter by source**: the pills at the top switch between **All**, **Default**, **Connected Sources** and **Drag & Drop**, with a count for each.
 - **Filter by engine**: the dropdown shows **All engines**, **DataTables** or **FooTable** tables.
 - **Search**: click the search icon, or press **/** on your keyboard, and type part of a table's name, its shortcode or its **#ID**. Press **Esc** to close the search.
 
@@ -77,11 +77,11 @@ Each row ends with two buttons:
 
 - **Edit** (pencil) opens the table in the editor, or a Drag & Drop table in the builder.
 - **More actions** (⋯) opens a menu with:
-  - **Duplicate**: copies the table and opens the copy. See [Duplicate a table](/guide/table-management/table-cloning-duplicating). Fluent Forms tables show a **Fluent Forms entries** link here instead.
+  - **Duplicate**: copies the table and opens the copy. See [Duplicate a table](/guide/table-management/table-cloning-duplicating). Fluent Forms tables show a **Fluent Forms Entries** link here instead.
   - **Move to trash**: hides the table from your site and moves it to the Trash.
   - **Delete permanently**: deletes the table straight away.
 
-To create a table, click **New table**. To import one from a file, click **Import**.
+To create a table, click **New Table**. To import one from a file, click **Import**.
 
 ![More actions menu of a table in the Tables list](/images/table-management/list/4.-More-Actions-Menu-Of-A-Table.webp)
 
@@ -111,7 +111,7 @@ Click the back arrow (**Back to tables**) beside the title to go back to the lis
 Two empty screens can appear:
 
 - **Trash is empty**: nothing is in the Trash. Click **Back to tables**.
-- **No tables**: every table is in the Trash. Click **View trash** to restore one, or **Create a table** to start a new one.
+- **No tables**: every table is in the Trash. Click **View trash** to restore one, or **Create a Table** to start a new one.
 
 ::: warning
 **Delete permanently** can't be undone. If you might need the table again, [export it as JSON](/guide/import-export/export-ninja-tables-csv-json) first.

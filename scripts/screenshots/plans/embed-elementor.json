@@ -1,0 +1,42 @@
+{
+  "doc": "docs/wordpress-integration/embed-tables.md",
+  "outDir": "public/images/wordpress-integration/embed",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "steps": [
+    {
+      "front": "/wp-admin/post.php?post={{Elementor page: Sales Report}}&action=elementor",
+      "waitUntil": "load",
+      "contentWidth": false
+    },
+    {
+      "wait": 18000
+    },
+    {
+      "eval": "elementor.getPreviewContainer().children.forEach(c=>c.children.forEach(w=>$e.run('document/elements/select',{container:w})))"
+    },
+    {
+      "wait": 5000
+    },
+    {
+      "hideCss": "#elementor-navigator, .e-notice-bar"
+    },
+    {
+      "eval": "const d=elementor.$previewContents[0];const st=d.createElement('style');st.textContent='header,.fs-announce,footer,.e-notice-bar{display:none!important}body,.fs-page,.fs-page-banner,.fs-page-body{background:#fff!important}.fs-page-banner{padding:24px 0 8px!important}.fs-page-title{font-family:Inter,-apple-system,\"Helvetica Neue\",sans-serif!important;font-weight:400!important;font-size:34px!important;text-align:left!important}.fs-page-body{padding-top:8px!important}';d.head.appendChild(st);d.defaultView.scrollTo(0,0)"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "shot": {
+        "name": "4.-Ninja-Tables-Widget-In-Elementor",
+        "clip": "viewport",
+        "highlights": [
+          ".elementor-control-table_id"
+        ]
+      }
+    }
+  ]
+}
