@@ -15,7 +15,7 @@ description: "Show Fluent Forms submissions in a table that updates by itself, c
 
 You need [Fluent Forms](https://fluentforms.com/) installed and a form with some entries.
 
-If Fluent Forms isn't installed, the **Fluent Forms entries** drawer says "Fluent Forms is not installed yet". Click **Install Fluent Forms now** to install and activate it in one step.
+If Fluent Forms isn't installed, the **Fluent Forms Entries** drawer says "Fluent Forms is not installed yet". Click **Install Fluent Forms now** to install and activate it in one step.
 
 If Fluent Forms is installed but out of date, the drawer shows a warning that Fluent Forms needs to be updated. Update it from the **Plugins** screen, then open the drawer again.
 
@@ -31,14 +31,14 @@ If Fluent Forms is installed but out of date, the drawer shows a warning that Fl
 
 ## Create a Fluent Forms table
 
-1. Go to **Create Table** and, under **Connect live data**, click **Fluent Forms entries**.
-2. Enter a **Table name**. Picking a form fills it in for you (for example "Contact Form entries"), and you can change it.
+1. Go to **Create Table** and, under **Connect Live Data**, click **Fluent Forms Entries**.
+2. Enter a **Table Name**. Picking a form fills it in for you (for example "Contact Form entries"), and you can change it.
 3. Under **Choose form**, select your form. The list shows each form as its ID and title.
 4. Under **Select form fields**, tick the fields you want. Your form's own fields start ticked, and the entry and payment fields start unticked. The list is grouped as **Entry details**, **Form fields** and **Payment**. Each ticked field becomes a column, in the form's field order. You can reorder the columns later in the **Columns** tab.
 5. Set **Entry Status** to **All** (default), **Read** or **Unread**. Read entries are the ones opened in **Fluent Forms › Entries**.
 6. Check **Max records**. It starts at **1000**, so a new table shows at most 1,000 entries. Raise the number, or clear the field to show all entries.
-7. Check the engine line. **DataTables** (recommended) is the default. Click **Change** to use FooTable. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
-8. Click **Create table**.
+7. Pick the **Engine**: **DataTables** (recommended) or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+8. Click **Create Table**.
 
 <!-- TODO(screenshot): fluent-forms-integration-2
   screen: Tables › Create Table › Connect live data › Fluent Forms entries

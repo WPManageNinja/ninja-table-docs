@@ -9,37 +9,39 @@ A **connected table** is a table whose rows come from somewhere else: your posts
 
 ## Connected table types
 
-You create a connected table from **Create Table** › **Connect live data**. Each tile opens a drawer on the right.
+You create a connected table from **Create Table** › **Connect Live Data**. Each tile opens a drawer on the right.
 
 | Tile | Rows come from | Plan |
 |---|---|---|
 | **WP Posts/CPTs** | Posts, pages and custom post types | Pro |
-| **WooCommerce products** | Your WooCommerce product catalog | Pro |
-| **WooCommerce reviews** | Reviews left on your WooCommerce products | Pro |
-| **Fluent Forms entries** | Submissions to a Fluent Forms form | Free |
-| **FluentCart products** | Your FluentCart product catalog | Free |
+| **WooCommerce Products** | Your WooCommerce product catalog | Pro |
+| **WooCommerce Reviews** | Reviews left on your WooCommerce products | Pro |
+| **Fluent Forms Entries** | Submissions to a Fluent Forms form | Free |
+| **Ninja Forms Entries** | Submissions to a Ninja Forms form | Pro |
+| **Gravity Forms Entries** | Submissions to a Gravity Forms form | Pro |
+| **WPForms Entries** | Submissions to a WPForms form | Pro |
+| **FluentCart Products** | Your FluentCart product catalog | Free |
 | **Google Sheets** | A published Google Sheet | Pro |
 | **Remote CSV / JSON** | A CSV file at a public URL | Pro |
-| **Custom SQL query** | A read-only SQL query on this or another database | Pro |
+| **Custom SQL Query** | A read-only SQL query on this or another database | Pro |
 
-All eight tiles always show. If WooCommerce or FluentCart isn't active, its drawer says so and links to install or activate it. If Fluent Forms isn't installed, the drawer offers **Install Fluent Forms now**.
+You only see tiles for plugins that are active on your site, such as WooCommerce, Ninja Forms, Gravity Forms or WPForms. **Fluent Forms Entries** and **FluentCart Products** always show. If one of those plugins is missing, its drawer helps you install it.
 
-![Create a table screen with the eight Connect live data tiles](/images/data-sources/connected-overview/1.-Create-A-Table-Screen.webp)
+![Create a table screen with the Connect live data tiles](/images/data-sources/connected-overview/1.-Create-A-Table-Screen.webp)
 
 ### When a Pro source is locked
 
-Every tile for a Pro source opens its drawer even on the Free plugin, but the drawer shows a notice instead of the form, and **Create table** is disabled:
+Every tile for a Pro source opens its drawer even on the Free plugin, but the drawer shows a notice instead of the form, and **Create Table** is disabled:
 
 - **Free plugin:** a panel such as "WP Posts tables are a Pro feature." with a short description, **Upgrade to Pro** and **View documentation**. WP Posts, WooCommerce products, WooCommerce reviews and Google Sheets also show **Watch video**. Remote CSV and Custom SQL show the same kind of panel without the video link.
 - **Pro active but out of date:** a yellow warning, "Please update Ninja Tables Pro to the latest version to use ..." (or "Please update to latest version of Ninja Tables Pro to use WooCommerce integration"). Update Ninja Tables Pro from **Plugins** and open the drawer again.
 
 ### Table engine
 
-Most drawers end with an engine line, **Engine: DataTables (recommended) · Change**. Click **Change** to choose **DataTables** or **FooTable** (lighter, for small tables). See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+Every drawer ends with an **Engine** choice: **DataTables** (recommended) or **FooTable** (lighter, for small tables). Ninja Tables remembers your last pick in this browser. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
 
-- The line appears in the Fluent Forms, FluentCart and Custom SQL drawers, and in the Google Sheets and Remote CSV drawers when the sheet-sync feature is available.
-- The WP Posts, WooCommerce products and WooCommerce reviews drawers have no engine line. Those tables start on FooTable.
-- You can change the engine later in **Table Configuration** › **Table engine** for WP Posts, Fluent Forms, FluentCart and Custom SQL tables. Switching keeps rows and columns but not the table's design settings. WooCommerce tables always use FooTable.
+- The engine can't be changed after the table is created.
+- Google Sheets and Remote CSV only offer the choice when your Pro version supports synced copies.
 
 Each source has its own guide:
 
@@ -80,7 +82,7 @@ What you see inside depends on the source:
 - **Appearance** holds source-specific display options, such as the cart buttons on product tables or the star colors on review tables. The table's general design lives in the **Styling** tab of **Table Design** of the editor.
 - **Add new column** adds a column filled from the source, such as a post meta value, a product SKU or a featured image. See [Dynamic columns reference](/guide/wordpress-integration/dynamic-columns-reference).
 
-Save your changes with the button at the bottom of each section (**Save settings**, **Update** or **Save and run**, depending on the source).
+Save your changes with the button at the bottom of each section (**Save settings**, **Update** or **Save and Run**, depending on the source).
 
 <!-- TODO(screenshot): connected-tables-overview-2
   screen: Tables › DOCTEST posts › Table Rows

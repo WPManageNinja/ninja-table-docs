@@ -11,12 +11,13 @@ On the Free plugin the **WP Posts/CPTs** drawer shows a Pro notice instead of th
 
 ## Create a WP Posts table
 
-1. Go to **Create Table** and, under **Connect live data**, click **WP Posts/CPTs**.
-2. Enter a **Table name**.
-3. Under **Post types**, tick at least one post type, for example **Posts**. Nothing is ticked when the drawer opens. See the list below.
+1. Go to **Create Table** and, under **Connect Live Data**, click **WP Posts/CPTs**.
+2. Enter a **Table Name**.
+3. Under **Post Types**, tick at least one post type, for example **Posts**. Nothing is ticked when the drawer opens. See the list below.
 4. Under **Columns**, tick at least one column. The list stays empty until you pick a post type.
 5. Optionally use **Conditions** (open by default) to filter the posts (see below).
-6. Click **Create table**.
+6. Pick the **Engine**: **DataTables** or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+7. Click **Create Table**.
 
 ![WP Posts/CPTs drawer with the Post types and Columns lists](/images/data-sources/create-wp-posts-table/1.-WP-Posts-CPTs-Drawer.webp)
 
@@ -24,7 +25,7 @@ Ninja Tables opens the new table on the **Table Rows** tab. The rows are read-on
 
 ### Post types
 
-The **Post types** list shows a counter, for example 0/28, and these entries:
+The **Post Types** list shows a counter, for example 0/28, and these entries:
 
 - **Posts**, **Pages** and **Media**, named as in WordPress.
 - Every other type registered on your site, such as a store's `product` or a page builder's template type, under its internal name.
@@ -68,7 +69,7 @@ By default the table lists only published posts. To include other statuses, such
 
 ### Order and limit
 
-The Create drawer doesn't set the order or a row limit, so a new table shows every matching post. The table starts on FooTable. To use DataTables, change **Table engine** in **Table Configuration**.
+The Create drawer doesn't set the order or a row limit, so a new table shows every matching post.
 
 To set **Order by column**, **Order by type** and **Query limit for frontend**, open **Edit query** › **Conditions** after you create the table (see below).
 

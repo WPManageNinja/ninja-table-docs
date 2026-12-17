@@ -23,12 +23,12 @@ Two settings on the remote side are important:
 
 ## Create a table from a remote database
 
-1. Go to **Create Table** and, under **Connect live data**, click **Custom SQL query**.
-2. Enter a **Table name**.
+1. Go to **Create Table** and, under **Connect Live Data**, click **Custom SQL Query**.
+2. Enter a **Table Name**.
 3. Set **SQL Connection Type** to **Remote/External SQL**.
 4. Fill in **DB host**, **DB host port**, **DB name**, **DB username** and **DB user password**.
 5. Write your query in **Custom SQL Query**, for example `SELECT id, name, city FROM customers`.
-6. Click **Create table**.
+6. Click **Create Table**.
 
 ![Custom SQL drawer with Remote/External SQL selected and the connection fields](/images/data-sources/custom-sql-remote-database/1.-Custom-SQL-Drawer-With-Remote-External.webp)
 
@@ -40,7 +40,7 @@ Each time the table loads, Ninja Tables connects again and reads the whole resul
 
 ## Change the connection or the query
 
-On the **Table Rows** tab, click **Source settings** on the **Rows come from SQL query** banner. The drawer shows the **Query** and, below it, the **Connection details**. Leave **DB user password** as is to keep the current password, or type a new one. Click **Save and run**. The password is never shown again after you save it.
+On the **Table Rows** tab, click **Source settings** on the **Rows come from SQL query** banner. The drawer shows the **Query** and, below it, the **Connection details**. Leave **DB user password** as is to keep the current password, or type a new one. Click **Save and Run**. The password is never shown again after you save it.
 
 <!-- TODO(screenshot): custom-sql-remote-database-2
   screen: Tables › a remote Custom SQL table › Table Rows › Source settings

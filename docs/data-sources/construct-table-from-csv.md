@@ -10,7 +10,7 @@ description: "Build a table from a CSV file at a public URL with the Remote CSV 
 For Google Sheets, use the dedicated [Google Sheets integration](/guide/data-sources/google-sheets-integration) instead.
 
 ::: warning CSV only
-The tile is called **Remote CSV / JSON**, but today it reads **CSV files only**. The field is labeled "A CSV or JSON file URL", yet a JSON URL is rejected with "Expected CSV but received invalid data type from the given url." To show JSON data, convert it to CSV first, or upload the JSON file with **Create Table** › **Upload a file**. See [Import a CSV, Excel or JSON file](/guide/import-export/import-table-data-from-a-csv).
+The tile is called **Remote CSV / JSON**, but today it reads **CSV files only**. The field is labeled "A CSV or JSON file URL", yet a JSON URL is rejected with "Expected CSV but received invalid data type from the given url." To show JSON data, convert it to CSV first, or upload the JSON file with **Create Table** › **Upload a File**. See [Import a CSV, Excel or JSON file](/guide/import-export/import-table-data-from-a-csv).
 :::
 
 ## Before you start
@@ -23,14 +23,14 @@ The tile is called **Remote CSV / JSON**, but today it reads **CSV files only**.
 
 ## Create the table
 
-1. Go to **Create Table** and, under **Connect live data**, click **Remote CSV / JSON**.
-2. Enter a **Table name**.
+1. Go to **Create Table** and, under **Connect Live Data**, click **Remote CSV / JSON**.
+2. Enter a **Table Name**.
 3. Paste the file's address into **CSV File URL**. On DataTables it must start with `https://`.
 4. Choose a **Sync Interval** (Every 1 hour by default). You can change it any time.
-5. Check the engine line. **DataTables** (recommended) is the default. Click **Change** to use FooTable, which fetches the file live. The two work differently (see below). On FooTable the URL field is called **Data source URL** and there is no **Sync Interval**.
+5. Pick the **Engine**. **DataTables** (recommended) keeps a synced copy of the file. **FooTable** fetches the file live. The two work differently (see below). On FooTable the URL field is called **Data source URL** and there is no **Sync Interval**.
 6. Click **Next**.
 7. Under **Select entry fields**, keep the columns you want. Every column starts ticked. Untick the ones you don't need, or use the checkbox next to the **Select entry fields** title to tick or untick them all. A long list also gets a search box. If no columns are found, you see "No columns found at that URL." under the address field.
-8. Click **Create table**.
+8. Click **Create Table**.
 
 ![Remote CSV drawer step 1 with the Data source URL field](/images/data-sources/construct-table-csv/1.-Remote-CSV-Drawer-Step-1.webp)
 

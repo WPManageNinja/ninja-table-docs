@@ -1,24 +1,26 @@
 ---
 title: "Create Table from Custom SQL"
-description: "Build a table from a read-only SQL SELECT query on your WordPress database or a remote MySQL database, with dynamic placeholders such as the current user or date."
+description: "Build a table from your WordPress database or a remote MySQL database, with the no-code visual builder or your own read-only SQL query."
 ---
 
 # Create Table from Custom SQL
 
-A **Custom SQL query** table (Pro) shows the result of a SQL query you write. The data is read from the database each time the table loads, so changes show up on the front end. For example, a table built on the WordPress users table lists every user, and a new user appears without any extra step.
+A **Custom SQL Query** table (Pro) shows data straight from a database. Pick the tables and columns in the **Visual Builder**, with no code, or write the SQL query yourself. The data is read from the database each time the table loads, so changes show up on the front end. For example, a table built on the WordPress users table lists every user, and a new user appears without any extra step.
 
 Only read-only `SELECT` queries are allowed, and only administrators can write them (see [Who can write SQL queries](#who-can-write-sql-queries)).
 
 ## Create a Custom SQL table
 
-1. Go to **Create Table** and, under **Connect live data**, click **Custom SQL query**.
-2. Enter a **Table name**.
-3. Write your query in **Custom SQL Query**, for example `SELECT * FROM wp_buyers_table`. The query is passed to the WordPress `$wpdb->get_results()` function.
-4. Leave **SQL Connection Type** on **Default WP SQL Table** to query this site's database. To query another database, choose **Remote/External SQL**. See [Connect a remote database](/guide/data-sources/custom-sql-remote-database).
-5. Check the engine line. **DataTables** (recommended) is the default. Click **Change** to use FooTable. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
-6. Click **Create table**.
+1. Go to **Create Table** and, under **Connect Live Data**, click **Custom SQL Query**.
+2. Enter a **Table Name**.
+3. Leave **SQL Connection Type** on **Default WP SQL Table** to query this site's database. To query another database, choose **Remote/External SQL**. See [Connect a remote database](/guide/data-sources/custom-sql-remote-database).
+4. Under **Build the query with**, choose how to make the query:
+   - **SQL Editor** (default): write the query in **Custom SQL Query**, for example `SELECT * FROM wp_buyers_table`.
+   - **Visual Builder**: choose everything from lists. See [Build a query without code](#build-a-query-without-code).
+5. Pick the **Engine**: **DataTables** (recommended) or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+6. Click **Create Table**.
 
-![Custom SQL query drawer with a SELECT query](/images/data-sources/create-table-custom-sql/1.-Custom-SQL-Query-Drawer.webp)
+![Custom SQL query drawer with the SQL Editor and a SELECT query](/images/data-sources/create-table-custom-sql/1.-Custom-SQL-Query-Drawer.webp)
 
 Ninja Tables runs the query and turns the fields of the first result row into text columns, named after the fields. The query must return at least one row, otherwise Ninja Tables can't detect the columns and says "SQL is valid but returned no rows, so columns cannot be detected." If the query has an error, an **SQL error** message shows what went wrong.
 
@@ -34,9 +36,52 @@ Ninja Tables runs the query and turns the fields of the first result row into te
 
 The rows are read-only. You can still rename columns, change their types and design the table in the **Styling** tab of **Table Design**.
 
+## Build a query without code
+
+The **Visual Builder** writes the SQL for you. Choose **Visual Builder** under **Build the query with**, then work from top to bottom. For a remote database, enter the connection details first and click **Connect and load tables**.
+
+![Visual Builder with a table and columns picked, a condition and a sort order](/images/data-sources/create-table-custom-sql/4.-Visual-Builder.webp)
+
+### 1. Pick tables and columns
+
+Tick at least one table under **Tables**, then the **Columns** to show. You can use up to 5 tables and 60 columns.
+
+### 2. Joins
+
+Joins connect the tables when you pick more than one. Ninja Tables fills in a link when it finds one and marks it **Suggested**, so check that it is right. For each extra table, choose:
+
+- **Keep all rows (left join)**: rows with no match in the extra table still show.
+- **Only matching rows (inner join)**: rows with no match are left out.
+
+**Join a table again** adds the same table a second time, for example to read two values from `wp_postmeta`.
+
+### 3. Conditions
+
+Conditions decide which rows show. Click **Add condition** and pick a column, a comparison such as **is**, **contains** or **between**, and a value. Use **Add group** to mix "all" and "any" rules. You can add up to 20 conditions.
+
+The lightning icon next to a value swaps it for a live one: **Logged-in user ID**, **Today (± days)**, **Logged-in user field** or **Logged-in user meta**.
+
+To show each visitor only their own data, turn on **Only the logged-in user's rows** and pick the **User ID column**, such as `post_author`. Logged-out visitors then see no rows. This works with your site's own database only.
+
+### 4. Group & Totals (optional)
+
+**Add total** sums up rows instead of listing them: **Count**, **Sum**, **Average**, **Minimum** or **Maximum**. The other columns you picked become the groups, for example a count of orders per customer.
+
+### 5. Sort & Limit
+
+Sort by up to 3 columns, and set the **Limit**, the most rows the table loads. The maximum is 3,000.
+
+### 6. Preview
+
+Click **Run preview** to see the first 5 rows and the SQL that was written for you. Then click **Create Table**.
+
+::: tip
+Need something the builder can't do? Open the table's **Source settings** and click **Switch to SQL** to keep going from the generated query. You can't switch back to the builder after that.
+:::
+
 ## Change the query later
 
-On the **Table Rows** tab, the banner reads **Rows come from SQL query**. Click **Source settings**, edit the **Query**, and click **Save and run**. For a remote database, the **Connection details** are in the same drawer. Ninja Tables runs the query again each time you open the **Table Rows** tab and when you save. Fields that are new in the result are added as columns, fields that no longer appear are dropped, and the columns you already set up keep their settings.
+On the **Table Rows** tab, the banner reads **Rows come from SQL query**. Click **Source settings**, change the **Visual Builder** or edit the **Query**, and click **Save and Run**. For a remote database, the **Connection details** are in the same drawer. Ninja Tables runs the query again each time you open the **Table Rows** tab and when you save. Fields that are new in the result are added as columns, fields that no longer appear are dropped, and the columns you already set up keep their settings.
 
 <!-- TODO(screenshot): create-table-from-custom-sql-3
   screen: Tables › a Custom SQL table › Table Rows › Source settings
@@ -49,6 +94,8 @@ On the **Table Rows** tab, the banner reads **Rows come from SQL query**. Click 
 -->
 
 ## What queries are allowed
+
+These rules apply to queries you write in the **SQL Editor**.
 
 - The query must start with `SELECT`. Comments before it are ignored, and it can start with an opening bracket.
 - A query that does not start with `SELECT` is rejected with "Only SELECT queries are allowed."
