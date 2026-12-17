@@ -1,11 +1,11 @@
 ---
 title: "FooTable or DataTables: Choose an Engine"
-description: "What the FooTable and DataTables engines do differently, which one to pick for a new table, and when you can switch later."
+description: "What the FooTable and DataTables engines do differently, which one to pick for a new table, and how to move a table to the other engine."
 ---
 
 # FooTable or DataTables: Choose an Engine
 
-Every Ninja Tables table is drawn on your site by an **engine**: **FooTable** or **DataTables**. You choose it when you create the table. DataTables is the recommended default and holds up well even for thousands of rows; FooTable is a lighter choice for small tables. This page helps you decide, because some tables can't change engine later.
+Every Ninja Tables table is drawn on your site by an **engine**: **FooTable** or **DataTables**. You choose it when you create the table. DataTables is the recommended default and holds up well even for thousands of rows; FooTable is a lighter choice for small tables. This page helps you decide, because **the engine can't be changed after the table is created**.
 
 ## The short answer
 
@@ -29,49 +29,35 @@ Both engines support search, sorting, pagination, custom filters and the filteri
 
 ## Which engine each table type can use
 
-| Table type | Engine choice at creation | Switch later |
-|---|---|---|
-| Default table, Upload a file, Import screen | DataTables (default) or FooTable | No, it is locked |
-| Fluent Forms entries, FluentCart products, Custom SQL query (Pro) | DataTables (default) or FooTable | Yes, in **Table Configuration** |
-| WP Posts/CPTs (Pro) | FooTable (no engine line in the panel) | Yes, in **Table Configuration** |
-| Google Sheets (Pro), Remote CSV / JSON (Pro) | DataTables when your Pro version supports synced copies (the default then), otherwise FooTable | No, it is locked |
-| WooCommerce products and reviews (Pro) | FooTable only | No |
-| Drag & Drop table | Not applicable, it uses its own builder | No |
+| Table type | Engine choice at creation |
+|---|---|
+| Default table, Upload a file, Import screen | DataTables or FooTable |
+| Fluent Forms entries, FluentCart products | DataTables or FooTable |
+| WP Posts/CPTs, Ninja Forms, Gravity Forms, WPForms, Custom SQL query (Pro) | DataTables or FooTable |
+| WooCommerce products and reviews (Pro) | DataTables or FooTable |
+| Google Sheets (Pro), Remote CSV / JSON (Pro) | DataTables or FooTable when your Pro version supports synced copies, otherwise FooTable |
+| Drag & Drop table | Not applicable, it uses its own builder |
 
 ## Choose the engine when you create a table
 
-On the [Create a table](/guide/creating-tables/table-types-overview) screen, most panels show an engine line, for example **Engine: DataTables (recommended) · Change**:
+On the [Create a table](/guide/creating-tables/table-types-overview) screen, the panel of each table type has an **Engine** choice near the bottom:
 
-1. Click **Change**.
-2. Pick **DataTables** or **FooTable** under **Rendering engine**.
-3. Finish the panel and click **Create table**.
+1. Click **DataTables** or **FooTable**.
+2. Finish the panel and click **Create Table**.
 
-![Rendering engine cards on the Default table panel](/images/creating-tables/choose-engine/1.-Rendering-Engine-Cards-On-The-Default.webp)
+Ninja Tables remembers your last pick in this browser, so check it each time you create a table.
 
-The **Import** screen shows the same **Rendering engine** choice after you pick the file, except for a **Exported from Drag & Drop**. WooCommerce products and reviews tables always use FooTable, and Drag & Drop tables use their own builder, so their panels don't show an engine choice.
+![Engine choice on the Default table panel](/images/creating-tables/choose-engine/1.-Rendering-Engine-Cards-On-The-Default.webp)
+
+The **Import** screen has the same choice, except for **Drag & Drop Table** files.
 
 ## Can I switch later?
 
-It depends on where the table's rows are stored. Open the table, go to **Table Configuration** and look at **Table engine**.
+No. Every table keeps the engine it was created with. **Table Configuration** › **Table engine** shows which one that is, for example "Drawn by the FooTable engine."
 
-- **Tables that store their own rows** keep the engine they were created with, and the engine can't be changed after the table is created. This includes Default tables, tables created from an uploaded file, and Google Sheets or Remote CSV tables. **Table engine** shows "Drawn by the FooTable engine" (or DataTables) with a note that the engine is locked.
-- **Connected tables that read their rows from elsewhere** can switch at any time: WP Posts/CPTs, Fluent Forms entries, FluentCart products and Custom SQL query tables. Pick the other engine under **Table engine** and click **Save**. The two cards read "DataTables: Faster with large tables, server-side paging and all new features. Best for new tables." and "FooTable: The engine most existing tables use. Fully supported - keep it if your table works well."
+To use the other engine, make the table again. For a connected table, such as WP Posts or WooCommerce, create a new one from the same source and pick the other engine. For a table with its own rows, follow the steps below.
 
-<!-- TODO(screenshot): choose-table-engine-2
-  screen: Tables › a Fluent Forms table › Table Configuration
-  table: -
-  state: Table engine cards with the engine switch warning visible
-  highlight: Table engine
-  view: admin
-  alt: Table Configuration tab with the FooTable and DataTables engine cards
-  blocked: no Fluent Forms table on the demo site (Fluent Forms not installed)
--->
-
-::: warning
-Switching engine only moves your data. Rows and columns are kept, but the table's design (colors, styling and layout settings) doesn't carry over. Set it up again in **Table Design** after you switch.
-:::
-
-### Move a locked table to the other engine
+### Move a table to the other engine
 
 To move a Default or uploaded table to the other engine, rebuild it from an export:
 

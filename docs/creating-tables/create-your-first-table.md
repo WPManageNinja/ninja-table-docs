@@ -5,19 +5,19 @@ description: "Build a Default table step by step: create it, add columns and row
 
 # Create Your First Table
 
-A **Default table** is a table whose rows you type, paste or import yourself. This guide walks through building one from start to finish: create the table, add columns and rows, style it, and put it on a page. For a shorter version, see the [guided setup and quick start](/guide/getting-started/onboarding-setup-guide).
+A **Default Table** is a table whose rows you type, paste or import yourself. This guide walks through building one from start to finish: create the table, add columns and rows, style it, and put it on a page. For a shorter version, see the [guided setup and quick start](/guide/getting-started/onboarding-setup-guide).
 
 ## Create the table
 
-1. In your WordPress admin, click **Ninja Tables**, then **Create Table** in the top bar. You can also click **New table** on the Tables list.
-2. On the **Create a table** screen, click **Default table** under **Start from scratch**.
+1. In your WordPress admin, click **Ninja Tables**, then **Create Table** in the top bar. You can also click **New Table** on the Tables list.
+2. On the **Create a Table** screen, click **Default Table** under **Start From Scratch**.
 
-3. In the panel that opens, enter a **Table name**. It's required.
+3. In the panel that opens, enter a **Table Name**. It's required.
 4. Optionally add a **Description**. The editor lets you add bold and italic text, lists, links and media.
-5. Check the engine line. It is set to **DataTables** (recommended), which suits tables of any size. Click **Change** and pick **FooTable** if you want the lighter classic engine or the Semantic UI / Bootstrap style library. The engine of a Default table can't be changed later; see [choose an engine](/guide/creating-tables/choose-table-engine) and [Create a FooTable](/guide/creating-tables/create-a-footable-table).
-6. Click **Create table**.
+5. Check the **Engine**. **DataTables** (recommended) suits tables of any size. Pick **FooTable** if you want the lighter classic engine or the Semantic UI / Bootstrap style library. The engine can't be changed later; see [choose an engine](/guide/creating-tables/choose-table-engine) and [Create a FooTable](/guide/creating-tables/create-a-footable-table).
+6. Click **Create Table**.
 
-![Default table panel with Table name, Description and the engine line](/images/creating-tables/create-first-table/1.-Default-Table-Panel-With-Table-Name.webp)
+![Default table panel with Table name, Description and the Engine choice](/images/creating-tables/create-first-table/1.-Default-Table-Panel-With-Table-Name.webp)
 
 The table opens in the editor on the **Table Rows** tab.
 
@@ -94,7 +94,7 @@ Click **Save column** after changing a column.
 Click the **Table Design** tab. On the left is a live preview of your table, which you can switch between Desktop, Tablet and Mobile. The side panel has three tabs.
 
 - **Styling**: **Style** (the style library, Semantic UI, Bootstrap 4 or Bootstrap 3 on FooTable, plus rows, borders and layout switches), **Typography** (font family and size) and **Title & Header** (show the table title, description and header row).
-- **Features**: **Search**, **Sorting** and **Pagination** (what visitors can search, the default order and how many rows show per page), **Mobile** (responsive breakpoint and stackable table), **Sticky Header & Column** (Pro), **Export & Print** (Pro) and **Row Details** (the row details popup).
+- **Features**: **Search**, **Sorting**, **Totals Row** (Pro), **Row Grouping** (Pro), **Pagination** (page numbers or **Load More**), **Responsive** (hidden columns and the small-screen layout), **Sticky Header & Column** (Pro), **Export & Print** (Pro) and **Row Details** (open a row in a popup, or on its own page with Pro).
 - **Colors**: pick a preset color scheme, or set your own colors (Pro).
 
 ![Table Design tab with the live preview and the Colors, Styling and Features tabs](/images/creating-tables/create-first-table/6.-Appearance-Tab-With-The-Live-Preview.webp)
