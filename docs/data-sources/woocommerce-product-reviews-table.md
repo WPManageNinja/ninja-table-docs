@@ -7,15 +7,16 @@ description: "Create a dynamic, searchable, and sortable table of your WooCommer
 
 The **WooCommerce Product Reviews Table** (Pro) turns your customer feedback into a searchable, sortable table. Showing reviews this way builds trust and helps new customers buy with confidence. The table reads the reviews live, so a new review appears as soon as WooCommerce publishes it.
 
-You need Ninja Tables Pro and WooCommerce active. If WooCommerce isn't active, the **WooCommerce reviews** drawer tells you to install or activate it. On the Free plugin the drawer shows a Pro notice instead of the form, and if Pro is out of date it asks you to update it. See [How connected tables work](/guide/data-sources/connected-tables-overview).
+You need Ninja Tables Pro and WooCommerce active. If WooCommerce isn't active, the **WooCommerce Reviews** drawer tells you to install or activate it. On the Free plugin the drawer shows a Pro notice instead of the form, and if Pro is out of date it asks you to update it. See [How connected tables work](/guide/data-sources/connected-tables-overview).
 
 ## Step 1: Create the reviews table
 
-1. Go to **Create Table** and, under **Connect live data**, click **WooCommerce reviews**.
-2. Enter a **Table name**, such as "Customer Feedback".
-3. Pick the products whose reviews you want to show from the **Product category**, **Product tags** and **Product type** lists. Leave a list empty to use all of its items.
+1. Go to **Create Table** and, under **Connect Live Data**, click **WooCommerce Reviews**.
+2. Enter a **Table Name**, such as "Customer Feedback".
+3. Pick the products whose reviews you want to show from the **Product Category**, **Product Tags** and **Product Type** lists. Leave a list empty to use all of its items.
 4. Set **Reviews Status** to **All** (the default), **Approved** or **Unapproved**. Unapproved reviews are the ones waiting in **WooCommerce › Reviews**. Choose **Approved** for a public table.
-5. Click **Create table**.
+5. Pick the **Engine**: **DataTables** (the default) or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+6. Click **Create Table**.
 
 <!-- TODO(screenshot): woocommerce-product-reviews-table-1
   screen: Tables › Create a table › Connect live data › WooCommerce reviews
@@ -27,7 +28,7 @@ You need Ninja Tables Pro and WooCommerce active. If WooCommerce isn't active, t
   blocked: needs a demo WooCommerce reviews table plus approved sample reviews (none exist; create drawer also shows lorem-ipsum tags)
 -->
 
-This drawer has no engine line. Reviews tables always use the FooTable engine.
+Reviews tables you made before version 5.5.4 stay on FooTable. To use DataTables, create a new reviews table.
 
 ## What the table shows
 

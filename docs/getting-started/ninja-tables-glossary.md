@@ -121,7 +121,7 @@ This glossary explains the terms you'll see in the Ninja Tables admin and in the
 
 **Merge/split cells:** Combining cells (see Cell merge and Rowspan) or splitting a merged cell back into separate cells.
 
-**Mobile layout:** The Table Design › Features › Mobile section for small screens: Responsive Breakpoint folds extra columns into a + drawer, and Stackable Table stacks rows as cards.
+**Mobile layout:** The Table Design › Features › Responsive section for small screens. Hidden Columns fold into a + drawer, and the Small-Screen Layout stacks rows as cards or flips the table.
 
 ## N
 
@@ -155,7 +155,9 @@ This glossary explains the terms you'll see in the Ninja Tables admin and in the
 
 **Row and cell settings:** Background and text colors for a single row or cell (Pro), set with the palette icons on a row and on each cell in Table Rows.
 
-**Row details popup:** The Table Design › Features › Row Details option that shows a row's full details in a popup.
+**Row details:** The Table Design › Features › Row Details option that shows everything in a row, in a popup or on the row's own page (Pro).
+
+**Row grouping:** Rows that share a value shown under one heading (Pro). See [Row Grouping](/guide/styling-design/row-grouping).
 
 **Rowspan:** Merging a cell vertically across two or more rows.
 
@@ -177,7 +179,7 @@ This glossary explains the terms you'll see in the Ninja Tables admin and in the
 
 **Source settings:** The panel that sets which rows a connected table pulls in, opened from the source banner.
 
-**Stackable table:** A mobile layout where each row stacks into a card instead of scrolling sideways. Set it in **Table Design** › **Features** › **Mobile** › **Stackable Table**.
+**Stackable table:** A mobile layout where each row stacks into a card instead of scrolling sideways. Set it in **Table Design** › **Features** › **Responsive** › **Small-Screen Layout**.
 
 **Star rating element:** A Drag & Drop element that shows a star rating in a cell.
 
@@ -189,7 +191,7 @@ This glossary explains the terms you'll see in the Ninja Tables admin and in the
 
 **Table Configuration:** The table editor tab for the engine, rendering mode (Ajax or Legacy) and caching.
 
-**Table Design:** The table editor tab where you style a table with a live preview. It has three tabs: Styling (style library, rows and borders, typography, title and header), Features (search, sorting, pagination, mobile (responsive breakpoint and stackable table), sticky header and column, export and print, and row details) and Colors.
+**Table Design:** The table editor tab where you style a table with a live preview. It has three tabs: Styling (style library, rows and borders, typography, title and header), Features (search, sorting, pagination, totals row, row grouping, responsive layout, sticky header and column, export and print, and row details) and Colors.
 
 **Table details:** The dialog you open with the pencil next to a table's name, to edit its title, caption and description.
 

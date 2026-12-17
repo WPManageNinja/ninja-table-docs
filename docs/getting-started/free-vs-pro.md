@@ -38,7 +38,8 @@ The same rules apply in the WordPress menu, where **Get Pro** appears under **Ni
 | WooCommerce reviews table | | ✅ |
 | Google Sheets table | | ✅ |
 | Remote CSV table | | ✅ |
-| Custom SQL query table, including a remote database | | ✅ |
+| Ninja Forms, Gravity Forms and WPForms entries tables | | ✅ |
+| Custom SQL query table, including a remote database and the no-code **Visual Builder** | | ✅ |
 
 See [All table types at a glance](/guide/creating-tables/table-types-overview).
 
@@ -83,13 +84,16 @@ In the free version you can pick the **Select field**, **Image/File/Lightbox** a
 | Search box position and full width | | ✅ |
 | Sorting on or off, default order by created date or by column | ✅ | ✅ |
 | **Manual** default order | | ✅ |
-| Pagination, rows per page and pagination position | ✅ | ✅ |
+| Pagination: page numbers or **Load More**, rows per page, entries info and position | ✅ | ✅ |
 | Let visitors change page size, scroll to the table top on page change | | ✅ |
+| **Totals Row** and **Row Grouping** | | ✅ |
 | Sticky header and sticky first column | | ✅ |
-| Responsive Breakpoint set to **Closed**, and Stackable Table | ✅ | ✅ |
-| Responsive Breakpoint set to **First Row** or **All Rows**, **Hide Empty Values**, **Hide Labels** | | ✅ |
+| Small-screen layout: **Stack** or **Flip** | ✅ | ✅ |
+| **Responsive Drawer** set to **Closed** | ✅ | ✅ |
+| **Responsive Drawer** set to **First Row** or **All Rows**, **Hide Empty Values**, **Hide Labels** | | ✅ |
 | Row details popup | ✅ | ✅ |
-| Export & Print buttons for visitors | | ✅ |
+| Row detail pages, link column and details-only columns | | ✅ |
+| Copy, CSV, Excel and Print buttons for visitors | | ✅ |
 | Default look for new tables in **Settings** › **Global Appearance** | ✅ | ✅ |
 
 In the free version, picking any scheme other than the default, or **Custom**, opens the upgrade pop-up. A banner above the preview says color customization is a Pro feature.
@@ -138,12 +142,12 @@ Click or drag a locked element in the free version and a message tells you it is
 |---|:-:|:-:|
 | `[ninja_tables]` shortcode with `id`, `filter`, `use_parent_width` and `info` | ✅ | ✅ |
 | `[ninja_table_info]`, `[ninja_table_cell]` and `[ninja_table_builder]` shortcodes | ✅ | ✅ |
-| Ninja Tables block for the block editor, and the classic editor button | ✅ | ✅ |
+| Ninja Tables block, Elementor widget and the classic editor button | ✅ | ✅ |
 | Advanced shortcode attributes, such as `per_page`, `columns`, `limit`, `skip` and `logged_in_only` | | ✅ |
 | Placeholders such as the current user or date in filters | | ✅ |
 | `[nt_ratings]` and `[nt_icon]` shortcodes | | ✅ |
-| Custom colors in the Ninja Tables block (preset colors are free) | | ✅ |
-| Block options: sorting by visitors, **Hide empty items**, **Hide Labels**, scroll to table top, page size changer, search position and full-width search, sticky first column and header, **Disable Sticky on Mobile** | | ✅ |
+| Custom colors in the block and the Elementor widget (preset colors are free) | | ✅ |
+| Block and Elementor widget options: **Totals Row**, **Row Grouping**, sorting by visitors, **Hide empty items**, **Hide Labels**, scroll to table top, page size changer, search position and full-width search, sticky first column and header, **Disable Sticky on Mobile** | | ✅ |
 
 See the [shortcode reference](/guide/advanced-features/shortcode-reference) for details.
 

@@ -13,16 +13,16 @@ For more detail on each step, see [Create your first table](/guide/creating-tabl
 
 ### Open Create Table
 
-Click **Create Table** in the top bar, or **New table** on the [Tables list](/guide/table-management/tables-list). The **Create a table** screen shows every kind of table in two groups: **Start from scratch** and **Connect live data**. Click **Default table** under **Start from scratch**.
+Click **Create Table** in the top bar, or **New Table** on the [Tables list](/guide/table-management/tables-list). The **Create a Table** screen shows every kind of table in two groups: **Start From Scratch** and **Connect Live Data**. Click **Default Table** under **Start From Scratch**.
 
 A panel opens on the right:
 
-1. Enter a **Table name**, for example "Pricing plans". It's required.
+1. Enter a **Table Name**, for example "Pricing plans". It's required.
 2. Optionally add a **Description**.
-3. Leave the engine on **DataTables** (recommended). Click **Change** and pick **FooTable** if you want the lighter classic engine for a small table. You can't change the engine of a Default table later, so see [choose an engine](/guide/creating-tables/choose-table-engine) if you're unsure.
-4. Click **Create table**.
+3. Leave the engine on **DataTables** (recommended). Pick **FooTable** if you want the lighter classic engine for a small table. You can't change the engine later, so see [choose an engine](/guide/creating-tables/choose-table-engine) if you're unsure.
+4. Click **Create Table**.
 
-![Default table panel with Table name, Description and the engine line](/images/getting-started/onboarding-setup-guide/6.-Default-Table-Panel-With-Table-Name.webp)
+![Default table panel with Table name, Description and the Engine choice](/images/getting-started/onboarding-setup-guide/6.-Default-Table-Panel-With-Table-Name.webp)
 
 ### Add your first column
 

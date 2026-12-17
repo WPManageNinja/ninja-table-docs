@@ -44,14 +44,14 @@ Ninja Tables reads sheets that are published to the web.
 
 ## Step 2: Create the table
 
-1. Go to **Create Table** and, under **Connect live data**, click **Google Sheets**.
-2. Enter a **Table name**.
+1. Go to **Create Table** and, under **Connect Live Data**, click **Google Sheets**.
+2. Enter a **Table Name**.
 3. Paste the link you copied into **Google Sheet CSV URL**. The link must start with `https://`.
 4. Choose a **Sync Interval** (Every 1 hour by default). You can change it any time.
-5. Check the engine line. **DataTables** (recommended) copies the sheet into your database and keeps it in sync. Click **Change** and pick FooTable if you need links or images from the sheet. If the drawer has no engine line, your Pro plugin is out of date: update it to get DataTables sync. On FooTable the URL field is called **Data source URL** and there is no **Sync Interval**.
+5. Pick the **Engine**. **DataTables** (recommended) copies the sheet into your database and keeps it in sync. Pick **FooTable** if you need links or images from the sheet. If the drawer has no **Engine** choice, your Pro plugin is out of date: update it to get DataTables sync. On FooTable the URL field is called **Data source URL** and there is no **Sync Interval**.
 6. Click **Next**.
 7. Under **Select entry fields**, tick the columns you want in the table, or use **Select all**.
-8. Click **Create table**.
+8. Click **Create Table**.
 
 ![Google Sheets drawer step 1 with the Data source URL field](/images/data-sources/google-sheets-integration/2.-Google-Sheets-Drawer-Step-1.webp)
 

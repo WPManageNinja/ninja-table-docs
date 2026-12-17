@@ -86,7 +86,7 @@ Not to get started. The free plugin covers tables you type in, upload from a fil
 == Will my tables work on phones?
 Yes. You can hide columns on small screens, or [stack each row as a card](/guide/responsive-design/stackable-table).
 == FooTable or DataTables?
-New tables use DataTables by default, which holds up well for thousands of rows. You can switch a new table to FooTable with **Change**. Tables that store their own rows keep the engine they were created with, so read [FooTable or DataTables](/guide/creating-tables/choose-table-engine) before you build a large table.
+DataTables is recommended for most tables and holds up well for thousands of rows. FooTable is light and suits small tables. You can't change the engine after a table is created, so read [FooTable or DataTables](/guide/creating-tables/choose-table-engine) before you build a large table.
 == Do tables slow my site down?
 On the free plugin, rows load with Ajax right after the page, and table data is cached. With Pro active, new tables default to Legacy rendering instead, which builds the rows into the page. See [Engine, rendering & caching](/guide/table-settings/table-rendering-settings).
 == Are tables accessible and SEO-friendly?

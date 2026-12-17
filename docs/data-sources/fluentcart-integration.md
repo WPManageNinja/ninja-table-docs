@@ -7,17 +7,17 @@ description: "Build a product table from your FluentCart store with add to cart,
 
 **FluentCart Integration** builds a product table from your FluentCart store. Customers can pick variations, add items to the cart, and buy or compare several products at once without leaving the table. It's free: every feature on this page, including bulk add to cart and product comparison, works without Ninja Tables Pro.
 
-You need FluentCart active. If it isn't, the **FluentCart products** drawer tells you to install or activate it.
+You need FluentCart active. If it isn't, the **FluentCart Products** drawer tells you to install or activate it.
 
 ## Step 1: Create a FluentCart table
 
-1. Go to **Create Table** and, under **Connect live data**, click **FluentCart products**.
-2. Enter a **Table name**, such as "Men's Shoes". It starts as "FluentCart products".
-3. Pick the products to show from the **Product category** and **Product brands** lists. Leave a list empty to show products from all of its items.
+1. Go to **Create Table** and, under **Connect Live Data**, click **FluentCart Products**.
+2. Enter a **Table Name**, such as "Men's Shoes". It starts as "FluentCart products".
+3. Pick the products to show from the **Product Category** and **Product Brands** lists. Leave a list empty to show products from all of its items.
 4. Turn on **Hide out of stock items** to leave out products with no stock.
 5. Set **Initial Order By**. It starts on **Default order**. Choose Product Title, Date, Price or Stock to sort, then pick **A → Z** or **Z → A** (**Z → A** is preselected). Visitors can still sort the table by any column.
-6. Check the engine line. **DataTables** (recommended) is the default. Click **Change** to use FooTable. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
-7. Click **Create table**.
+6. Pick the **Engine**: **DataTables** (recommended) or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+7. Click **Create Table**.
 
 ![FluentCart products drawer with category, stock and order options](/images/data-sources/fluentcart-integration/1.-FluentCart-Products-Drawer-With-Category-Stock.webp)
 
@@ -51,7 +51,7 @@ The same choices as on the Create screen: **Select Products By Category**, **Sel
 ### Appearance
 
 - **Show cart details before table** / **Show cart details after table**: a cart summary above or below the table. It only shows when the visitor's cart isn't empty. A new table has both on.
-- **Show bulk actions**: adds checkboxes and a **Bulk Actions** menu (**Add to Cart**, **Compare Products**). See [Bulk add to cart & product comparison](/guide/table-management/woocommerce-product-comparison-bulk-add-to-cart).
+- **Show bulk actions**: adds checkboxes and a **Bulk actions** menu (**Add to Cart**, **Compare Products**). See [Bulk add to cart & product comparison](/guide/table-management/woocommerce-product-comparison-bulk-add-to-cart).
 - **Show go to cart button** and **Show checkout button**: buttons that take the customer to the cart or checkout. A new table has both on, and **Show bulk actions** off.
 - **Cart text** and **Checkout text**: the wording on those buttons.
 

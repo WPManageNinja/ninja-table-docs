@@ -7,16 +7,17 @@ description: "Build a WooCommerce product table with add to cart, variations, ca
 
 A **WooCommerce products table** (Pro) lists your store's products in a searchable, sortable table with an **Add To Cart** button on every row. It suits wholesale order forms, product catalogs and quick-order pages. The table reads your products live, so prices and stock stay current.
 
-You need WooCommerce active. If it isn't, the **WooCommerce products** drawer tells you to install or activate it. On the Free plugin the drawer shows a Pro notice instead of the form, and if Pro is out of date it asks you to update it. See [How connected tables work](/guide/data-sources/connected-tables-overview).
+You need WooCommerce active. If it isn't, the **WooCommerce Products** drawer tells you to install or activate it. On the Free plugin the drawer shows a Pro notice instead of the form, and if Pro is out of date it asks you to update it. See [How connected tables work](/guide/data-sources/connected-tables-overview).
 
 ## Create a WooCommerce products table
 
-1. Go to **Create Table** and, under **Connect live data**, click **WooCommerce products**.
-2. Enter a **Table name**.
-3. Pick the products to show from the **Product category**, **Product tags** and **Product type** lists. Each entry shows how many products it holds, for example "Uncategorized (2)". Product types are Simple product, Variable product, Grouped product and External/Affiliate product. Leave a list empty to use all of its items. A list reads "None in your store yet." when your store has no entries for it.
+1. Go to **Create Table** and, under **Connect Live Data**, click **WooCommerce Products**.
+2. Enter a **Table Name**.
+3. Pick the products to show from the **Product Category**, **Product Tags** and **Product Type** lists. Each entry shows how many products it holds, for example "Uncategorized (2)". Product types are Simple product, Variable product, Grouped product and External/Affiliate product. Leave a list empty to use all of its items. A list reads "None in your store yet." when your store has no entries for it.
 4. Turn on **Hide out of stock items** to leave out products with no stock. It is off by default.
 5. Set **Initial Order By**: Product Title, Date, Menu Order, Average Rating, Price, Popularity (Sales) or Random. Then choose **A → Z** or **Z → A** (Random has no direction). Leave it unset to keep the default order. Visitors can still sort the table by any column.
-6. Click **Create table**.
+6. Pick the **Engine**: **DataTables** or **FooTable**. You can't change it later. See [Choose a table engine](/guide/creating-tables/choose-table-engine).
+7. Click **Create Table**.
 
 <!-- TODO(screenshot): woocommerce-integration-1
   screen: Tables › Create a table › Connect live data › WooCommerce products
@@ -27,8 +28,6 @@ You need WooCommerce active. If it isn't, the **WooCommerce products** drawer te
   alt: WooCommerce products drawer with the product lists and ordering options
   blocked: needs a demo WooCommerce store: only 2 placeholder products (lorem-ipsum tags) exist and no saved demo Woo table, so no natural drawer or front-end shot; the only existing Woo tables are DOCTEST-titled
 -->
-
-This drawer has no engine line. WooCommerce tables always use the FooTable engine.
 
 The new table starts with these columns: Image, Name, Category, Price, Quantity and Buy. Its **Appearance** options start with the cart summary before and after the table, **Show go to cart button** and **Show checkout button** turned on, and **Show bulk action** turned off.
 
@@ -80,7 +79,7 @@ These options add cart features around the table. Click **Save settings** to kee
 - **Show cart details before table** / **Show cart details after table**: a cart summary above or below the table, for example "2 Items | $45.00". It stays hidden until the visitor's cart has something in it.
 - **Show go to cart button** and **Show checkout button**: buttons inside that cart summary that take the customer to the cart or to checkout. They only appear together with the summary, so keep at least one of the two cart details options on.
 - **Cart text** and **Checkout text**: the wording on those buttons. The defaults are "View cart" and "Checkout".
-- **Show bulk action**: adds checkboxes and a **Bulk Actions** menu so customers can add several products to the cart at once or compare them. See [Bulk add to cart & product comparison](/guide/table-management/woocommerce-product-comparison-bulk-add-to-cart).
+- **Show bulk action**: adds checkboxes and a **Bulk actions** menu so customers can add several products to the cart at once or compare them. See [Bulk add to cart & product comparison](/guide/table-management/woocommerce-product-comparison-bulk-add-to-cart).
 
 <!-- TODO(screenshot): woocommerce-integration-3
   screen: Tables › DOCTEST woo › Table Rows › Source settings › Appearance
