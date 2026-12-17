@@ -7,6 +7,45 @@ description: "Stay updated with the latest improvements, new features, bug fixes
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in Ninja Tables.
 
+## Ninja Tables v5.5.4
+
+*Released on December 17, 2026*
+
+::: code-group
+
+```md [🆕 New Features]
+• Added: No-code query builder for Custom SQL tables (Pro).
+• Added: Flip small-screen layout and a Load More button on DataTables and FooTable.
+• Added: Row Details - detail pages and link column alongside the popup (Pro).
+• Added: Row Grouping - group rows by a column value (Pro).
+• Added: Totals Row - sum, average, min, max or count per column (Pro).
+• Added: Totals Row and Row Grouping in the Elementor widget and Gutenberg block (Pro).
+• Added: Copy button - copy DataTables data to clipboard (Pro).
+• Added: Entries info ("Showing X of Y") on DataTables and FooTable.
+• Added: Elementor widget with the table's design settings.
+• Added: DataTables engine for WooCommerce Reviews tables.
+• Added: Filter bar layout, search by selected columns, and global and per-table design defaults.
+```
+
+```md [🔧 Improvements]
+• Improved: Default table design - cleaner search, sort arrows and pagination.
+• Improved: Import screen - formats grouped by type.
+• Improved: Tables list search - find tables by ID or shortcode.
+• Improved: Front-end edit popups.
+```
+
+```md [🔒 Security]
+• Security: Hardened table imports, public table data, permission checks, DataTables setup and Button column links.
+```
+
+```md [🐛 Bug fixes]
+• Fixed: Price sorting in WooCommerce and FluentCart tables, JSON imports and Custom SQL sorting.
+• Fixed: Own-data-only tables showing other users' rows.
+• Fixed: DataTables header and totals text on dark themes.
+```
+
+:::
+
 ## Ninja Tables v5.5.3
 
 *Released on November 20, 2026*

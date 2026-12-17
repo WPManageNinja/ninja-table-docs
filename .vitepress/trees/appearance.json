@@ -84,6 +84,8 @@
       "nodes": [
         "search",
         "sorting",
+        "totals",
+        "grouping",
         "pagination"
       ]
     },
@@ -233,6 +235,7 @@
             "Turn on or off (on by default)",
             "Texts: Placeholder, Empty Result, Dropdown Heading",
             "Look: Position, Full Width (colors are in the Colors tab)",
+            "Visitors can search in chosen columns",
             "Leave a column out: turn off Searchable in column settings (Pro)"
           ],
           "ux": "Help visitors find the right row in seconds.",
@@ -255,21 +258,53 @@
           "state": "on"
         },
         {
+          "id": "totals",
+          "label": "Totals Row",
+          "link": "/guide/styling-design/totals-row",
+          "pro": true,
+          "group": "Find and browse",
+          "changes": "Adds a row at the bottom of the table with a total for each number column you choose.",
+          "visitors": "The sum, average or count at a glance, updated as they search and filter.",
+          "facts": [
+            "Per column: None, Sum, Average, Lowest, Highest, Count",
+            "Covers all rows that match the search and filters"
+          ],
+          "ux": "Show sums and averages under number columns.",
+          "state": "off"
+        },
+        {
+          "id": "grouping",
+          "label": "Row Grouping",
+          "link": "/guide/styling-design/row-grouping",
+          "pro": true,
+          "group": "Find and browse",
+          "changes": "Puts rows that share a value under one heading, such as products by category.",
+          "visitors": "A long table split into named groups, with the number of rows in each.",
+          "facts": [
+            "Group by: one visible column",
+            "Show Row Count: on by default"
+          ],
+          "ux": "Group rows under headings that are easy to scan.",
+          "state": "off"
+        },
+        {
           "id": "pagination",
           "label": "Pagination",
           "link": "/guide/styling-design/pagination",
           "group": "Find and browse",
-          "changes": "Splits a long table into pages instead of one long scroll. You set the rows per page and where the page numbers sit.",
-          "visitors": "Page numbers under the table, with a limited number of rows at a time.",
+          "changes": "Shows a long table a few rows at a time, with page numbers or a **Load More** button. You set how many rows show and where the controls sit.",
+          "visitors": "Page numbers or a Load More button under the table, and a line that says how many rows there are.",
           "facts": [
             "Pagination: on / off switch",
             "Rows Per Page: 20 by default",
+            "Pagination Style: Page Numbers, Load More",
+            "Show Entries Info: on by default",
             "Let Visitors Change Page Size: Pro",
             "Scroll To The Table Top On Page Change: Pro",
             "Position: Left, Center, Right",
             "Colors: Pagination Colors in the Colors tab"
           ],
-          "ux": "Break a long table into easy pages.",
+          "ux": "Page numbers or Load More for long tables.",
           "state": "on"
         },
         {
@@ -296,29 +331,34 @@
           "link": "/guide/responsive-design/stackable-table",
           "sidebar": "Responsive & stackable table",
           "group": "Keep it readable",
-          "changes": "Decides what a wide table does on a small screen. Columns can fold into a **+** drawer, rows can turn into cards, and a click can open the details of a row in a popup.",
+          "changes": "Decides what a wide table does on a small screen. Columns can fold into a **+** drawer, rows can turn into cards, or the table can flip so rows become columns.",
           "visitors": "On phones, a table that fits the screen instead of forcing sideways scrolling.",
           "facts": [
-            "Responsive drawer: Closed, First Row (Pro), All Rows (Pro)",
+            "Responsive Drawer: Closed, First Row (Pro), All Rows (Pro)",
             "Toggle Position: First Column, Last Column",
-            "Enable Stackable Table: you pick the devices",
+            "Small-Screen Layout: Stack or Flip",
+            "Apply On: you pick the devices",
             "Card Look: Hide Column Headings, Hide Internal Borders"
           ],
           "ux": "Make wide tables comfortable on phones."
         },
         {
           "id": "row-details",
-          "label": "Row Details Popup",
+          "label": "Row Details",
+          "sidebar": "Row details popup & pages",
+          "pro": "partial",
+          "proNote": "Free: popup only",
           "link": "/guide/styling-design/row-details-popup",
           "group": "Keep it readable",
-          "changes": "Makes every row clickable. A click opens a pop-up with all of that row's columns as label and value pairs.",
-          "visitors": "A pop-up with the whole row, so they don't scroll sideways to read it. Esc, the × button or a click outside closes it.",
+          "changes": "Lets visitors open a row to see all of its columns, in a popup or on its own page. On Pro you also choose which columns show only in the details.",
+          "visitors": "The whole row in one place, with a link they can share when you use detail pages.",
           "facts": [
-            "Row Details Popup: on or off, off by default",
-            "Skips empty and hidden columns",
-            "Opens with a click, Enter or Space"
+            "Row Details: on or off, off by default",
+            "Show Details In: Popup, Page, Popup + Page (Pro)",
+            "Open With: Row Click, Link On A Column (Pro)",
+            "Column Layout: In table, In details (Pro)"
           ],
-          "ux": "Open a row's full details in a pop-up.",
+          "ux": "Open a row's full details in a popup or on a page.",
           "state": "off"
         },
         {
@@ -328,10 +368,11 @@
           "sidebar": "Export & print buttons",
           "pro": true,
           "group": "Take the data",
-          "changes": "Adds **CSV**, **Excel** and **Print** buttons to the table on your site. You choose which buttons, their labels and colors, and where they sit.",
-          "visitors": "Buttons that download or print the rows they are currently viewing, so a search they ran is kept.",
+          "changes": "Adds **Copy**, **CSV**, **Excel** and **Print** buttons to the table on your site. You choose which buttons, their labels and colors, and where they sit.",
+          "visitors": "Buttons that copy, download or print the rows they are currently viewing, so a search they ran is kept.",
           "facts": [
-            "Buttons: CSV, Excel (when Pro supports it), Print",
+            "Buttons: Copy (DataTables only), CSV, Excel, Print",
+            "Button Style: Separate Buttons, One Menu",
             "Each button: Button Text, Background, Text",
             "Position: After Search Box, Top Of The Table, Bottom Of The Table",
             "Alignment: Left, Center, Right"
@@ -352,10 +393,11 @@
           "label": "Default design for new tables",
           "link": "/guide/styling-design/use-design-as-default",
           "sidebar": "Default design for new tables",
-          "changes": "Sets the starting color, library, font, title, search, sorting and pagination of tables you create from now on. Tables you already have are never changed.",
+          "changes": "Sets the starting style, features and colors of tables you create from now on. Tables you already have are never changed.",
           "visitors": "New tables that already look on-brand the moment they are created.",
           "facts": [
-            "Set in the gear icon › Settings › Global appearance",
+            "Set in the gear icon › Settings › Global Appearance",
+            "Tabs: Styling, Features, Colors",
             "Affects new tables only; existing tables stay unchanged"
           ],
           "ux": "Start every new table already on-brand."

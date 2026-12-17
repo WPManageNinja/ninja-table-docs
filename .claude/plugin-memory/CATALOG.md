@@ -107,7 +107,7 @@ Gating model (from `04-sources-integration-pro.md` §2): Pro registers `activate
 - **Key files:** `RawSqlProvider.php`, `RemoteWpdb.php`; Vue `components/tables/sources/RawSqlCreate.vue`.
 - **User-facing surface:** Create tile **Custom SQL query** (SQL Connection Type), "Save and run" drawer; Settings › Permissions "Let these roles write SQL queries".
 - **Drives docs:** `docs/data-sources/create-table-from-custom-sql.md`, `docs/data-sources/custom-sql-remote-database.md`
-- **Last fully audited:** v5.2.18 (redesign @ 48b8aec9, docs overhaul 2026-10-30)
+- **Last fully audited:** v5.2.18 (redesign @ 48b8aec9, docs overhaul 2026-10-30); visual builder added in v5.5.4 (docs synced 2026-12-17)
 
 ### Modules/GoogleSheetSync (Pro, `ninja-tables-pro/app/Modules/GoogleSheetSync/`)
 - **Purpose:** Google Sheets / CSV **on the DataTables engine**: imports into the DB table, background auto-sync via WP-Cron (`ninja_tables_gsheet_sync`, `ninja_tables_gsheet_cleanup_tmp`), chunked processing, feature flag `google_sheet_dt`.
@@ -204,7 +204,7 @@ All paths relative to `resources/admin/`; routes from `routes.js` (hash router u
 | `…/columns` (data_columns, hidden) | `components/Table/ColumnEditor/TableColumns.vue` | `docs/table-settings/column-rearrangement.md` |
 | `…/import-export` (no tab) | `components/Table/Tools/{ExportImport,Import}.vue` | `docs/import-export/export-ninja-tables-csv-json.md`, `docs/import-export/import-csv-file-to-an-existing-table.md` |
 | `…/filters` (data_filters, Pro) | `views/editor/CustomFiltersTab.vue`, `components/Table/TableFilters/*.vue` | `docs/table-settings/custom-filters.md` |
-| `…/design_studio` Appearance | `views/editor/AppearanceTab.vue`, `components/editor/design/*.vue` | `docs/styling-design/table-style-settings.md` (hub), `table-color-settings.md`, `table-font-settings.md`, `add-or-remove-search-or-filter-functionality.md`, `sorting.md`, `pagination.md`, `other-design-settings.md`, `use-design-as-default.md` (all `docs/styling-design/`), `docs/table-settings/language-settings.md`, `docs/table-settings/csv-and-print-button.md` (ExportSection), `docs/responsive-design/stackable-table.md` |
+| `…/design_studio` Appearance | `views/editor/AppearanceTab.vue`, `components/editor/design/*.vue` | `docs/styling-design/table-style-settings.md` (hub), `totals-row.md`, `row-grouping.md` (5.5.4), `table-color-settings.md`, `table-font-settings.md`, `add-or-remove-search-or-filter-functionality.md`, `sorting.md`, `pagination.md`, `other-design-settings.md`, `use-design-as-default.md` (all `docs/styling-design/`), `docs/table-settings/language-settings.md`, `docs/table-settings/csv-and-print-button.md` (ExportSection), `docs/responsive-design/stackable-table.md` |
 | `…/configuration` | `views/editor/TableConfigurationTab.vue` | `docs/table-settings/table-rendering-settings.md`, `docs/creating-tables/choose-table-engine.md` |
 | `…/table_editing` (Pro) | `views/editor/FrontendEditingTab.vue` | `docs/advanced-features/frontend-editing.md` |
 | `…/additional_css` | `views/editor/CustomCodeTab.vue` | `docs/table-management/table-styling-css-selector.md` |

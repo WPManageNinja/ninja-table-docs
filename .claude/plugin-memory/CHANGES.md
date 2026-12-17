@@ -6,6 +6,15 @@ the docs currently describe.
 
 ---
 
+## v5.5.4 sync (December 17, 2026)
+- **Source:** installed free + Pro 5.5.4 on Local site **fcrmv3** (`http://localhost:10053`); free code read from `origin/develop` @ `8c0d04cd` (its `app/` matches the installed plugin). The "cart" site is still on 5.5.0.
+- **Scope:** only what the 5.5.4 changelog touches, plus 5.5.1-5.5.3 facts found wrong on the same pages. Not a full audit, so CATALOG audit dates were not bumped.
+- **New pages:** `styling-design/totals-row.md`, `styling-design/row-grouping.md` (nodes `totals`, `grouping` in `trees/appearance.json`).
+- **Rewritten:** row details (popup + detail pages), responsive/stackable (Stack and Flip), default design (Styling / Features / Colors tabs). **Updated:** pagination, export & print, custom filters, search, rows & borders, Custom SQL (visual builder), embed (Elementor widget), import pages, Free vs Pro, glossary, settings overview, calculation page.
+- **Facts corrected:** the engine is locked for every table (no "switch later"); WP Posts and WooCommerce drawers have an engine choice; tiles for missing plugins are hidden, except Fluent Forms and FluentCart.
+- **Tooling:** runner takes `--site=` / `NT_SITE`; `seed.sh --features` seeds Store Sales, Support Team, Laptop Comparison, Used Cars.
+- **Open:** no dedicated pages yet for Ninja Forms, Gravity Forms and WPForms entries tables (Pro, since 5.5.3); they are only listed in the overviews.
+
 ## Docs overhaul: every page checked against the plugin (October 30, 2026)
 - **Source:** free `ninja-tables-dev` `redesign` @ `48b8aec9` (5.2.18; one styling-only commit past the baseline), Pro 5.2.18, Ninja Charts on the local site.
 - **Skill:** `ninja-tables-docs-overhaul` (new). Working files in `.claude/docs-overhaul/` (FEATURE-MAP, LEDGER, JOURNEY, QUESTIONS, PHASE-C-BRIEF, `features/`, `reports/`).
