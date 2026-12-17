@@ -1,65 +1,55 @@
 ---
 title: "Default Design for New Tables"
-description: "Choose the look every new table starts with, such as color scheme, style, font, search, sorting and rows per page, in Settings › Global appearance."
+description: "Choose the design every new table starts with: style, font, search, sorting, pagination, small-screen layout and colors, in Settings › Global Appearance."
 ---
 
 # Default Design for New Tables
 
-**Global Appearance** sets the starting design of every table you create next. It saves you from repeating the same color, font and pagination choices on each new table. Defaults only affect **new** tables; existing tables are never changed, and you can still adjust any table in its own **Table Design** tab.
-
-There is no "use as default" button inside a table's Table Design tab. Defaults are set in one place only.
+**Global Appearance** sets the starting design of every table you create next, so you don't repeat the same choices each time. It only affects **new** tables. Tables you already have never change, and you can still adjust any table in its own **Table Design** tab.
 
 1. Click the **gear** icon in the top bar, then **Settings**.
-2. Open **Global Appearance**. The card is titled **Global Appearance Settings**.
+2. Open **Global Appearance**.
+3. Set your defaults in the **Styling**, **Features** and **Colors** tabs.
+4. Click **Save settings**. The button switches on once you change something.
 
-![Global Appearance settings with the default table color and styling library group](/images/styling-design/use-design-as-default/1.-Global-Appearance-Settings-With-Color-Library.webp)
+![Global Appearance settings on the Styling tab, with the style library and its switches](/images/styling-design/use-design-as-default/1.-Global-Appearance-Settings-With-Color-Library.webp)
 
-## Default Table Color
+The defaults apply to new tables from every source except the Drag & Drop builder. They are the same options as in a table's own **Table Design** tab, so each section below links to the page that explains it.
 
-Pick the color scheme new tables start with. The schemes are the same as in [Table Colors](/guide/styling-design/table-color-settings): **Default**, **White**, **Red**, **Orange**, **Yellow**, **Olive**, **Green**, **Teal**, **Blue**, **Violet**, **Purple**, **Pink**, **Grey** and **Black**. The default is **Default**, which follows your theme.
+## Styling
 
-## Default Styling Library
+- **Style**: the **Style Library** (**Semantic UI** by default, **Bootstrap 4** or **Bootstrap 3**), its row and border switches, **Hide All Borders** and **Border Width (px)**. DataTables tables get the matching DataTables styles. See [Rows & Borders](/guide/styling-design/table-rows-borders).
+- **Typography**: **Font Family** and **Font Size**. See [Fonts](/guide/styling-design/table-font-settings).
+- **Title & Header**: **Show Table Title**, **Show Table Description** and **Hide Header Row**. All three are off by default.
 
-- **Styling library**: **Semantic UI** (default), **Bootstrap 4** or **Bootstrap 3**. Semantic UI suits most sites; pick Bootstrap only if your theme already uses it.
-- Style switches: they change with the library, the same lists as on [Rows & Borders](/guide/styling-design/table-rows-borders).
+![Typography and Title & Header defaults in Global Appearance](/images/styling-design/use-design-as-default/2.-Default-Font-And-Show-Settings.webp)
 
-## Default Font setting
+## Features
 
-- **Font family**: **Inherit from theme** (default) or one of the generic families.
-- **Font size**: the default is 14.
+- **Search**: the search box, its texts, and its **Position** and **Full Width** (Pro). See [Search Box](/guide/styling-design/add-or-remove-search-or-filter-functionality).
+- **Sorting**: click-to-sort headings, and whether new tables open with the oldest or newest rows first. To sort by a column or by hand, use the table's own settings. See [Sorting](/guide/styling-design/sorting).
+- **Pagination**: on or off, **Rows Per Page**, the page-size options (Pro) and the **Position**. See [Pagination](/guide/styling-design/pagination).
+- **Responsive**: the drawer for hidden columns, and **Enable Stackable Table** with its devices and card look. See [Responsive & Stackable Table](/guide/responsive-design/stackable-table).
+- **Sticky Header & Column** (Pro): see [Sticky Header & First Column](/guide/styling-design/other-design-settings).
+- **Row Details**: turn on the **Row Details Popup** for new tables. See [Row Details](/guide/styling-design/row-details-popup).
 
-## Show
+![Features tab of Global Appearance with the search, sorting and pagination defaults](/images/styling-design/use-design-as-default/3.-Default-Features-And-Save-Settings.webp)
 
-- **Table title**: off by default.
-- **Table description**: off by default.
-- **Hide all borders**: off by default.
+Some options can only be set on each table: **Load More**, the **Flip** layout, **Totals Row**, **Row Grouping** and the export buttons.
 
-![Default font family, font size and show options in Global Appearance](/images/styling-design/use-design-as-default/2.-Default-Font-And-Show-Settings.webp)
+## Colors
 
-## Default Features
+Pick the color scheme new tables start with, or choose **Custom** to set each color (Pro). The options are the same as in [Table Colors](/guide/styling-design/table-color-settings).
 
-- **Search box**: on by default.
-- **Sorting**: on by default.
-- **Default Pagination settings**: **Pages** (default) or **Show all rows**.
-- **Rows per page**: shown when **Pages** is chosen. The default is 20.
+## If you never save defaults
 
-![Default features group with search, sorting and rows per page, and the Save settings button](/images/styling-design/use-design-as-default/3.-Default-Features-And-Save-Settings.webp)
+New tables start with this design:
 
-Click **Save settings** to keep your changes. The button switches on once you change something.
-
-## When you have never saved defaults
-
-A fresh site starts new tables with this baseline:
-
-- Color scheme **Default**, styling library **Semantic UI**.
-- Style switches **Hover Rows**, **Striped Rows** and **Vertically Centered Table Cell Contents** turned on.
-- **Font family** inherited from the theme, **Font size** 14.
-- Title and description hidden, header row shown.
-- Search and sorting on, sorted by created date with the oldest first.
-- Pagination on with 20 rows per page.
-- Engine **FooTable**. New tables use the **Legacy** rendering setting when Pro is active and **Ajax** on the free version, see [Engine, Rendering & Caching](/guide/table-settings/table-rendering-settings).
-
-Once you save **Global Appearance**, your saved values replace this baseline.
+- **Semantic UI**, with **Hover Rows**, **Striped Rows** and **Vertically Centered Table Cell Contents** on.
+- Your theme's font at 14 px, and no extra colors.
+- No title or description, and a visible header row.
+- Search and sorting on, oldest rows first.
+- 20 rows per page.
 
 ## Related
 

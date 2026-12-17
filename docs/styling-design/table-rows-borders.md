@@ -55,6 +55,8 @@ These switches draw or remove the lines between cells.
 - **Hide Vertical Borders**: removes the vertical lines between the cells of the body rows. Tooltip: "This will hide Vertical borders of table body rows" (DataTables: "vertical").
 - **Hide All Borders** (DataTables only): removes every border from the table. Tooltip: "Remove all borders from the table".
 
+Under the switches, **Border Width (px)** sets how thick the borders are, from 1 (the default) to 5 pixels. It changes the borders your table already shows and works on every library and both engines.
+
 Hide the horizontal lines for a clean list look, or the vertical lines for a row-based look. Turn on both and the body rows have no inner lines at all.
 
 ## Layout
@@ -66,7 +68,7 @@ Hide the horizontal lines for a clean list look, or the vertical lines for a row
 Check the result in the preview. Use the **Desktop**, **Tablet** and **Mobile** buttons above the preview to see how the table looks at each width, then click **Save**.
 
 ::: warning
-The FooTable and DataTables styles are separate sets. If you change a table's engine, open **Style** again and set the switches for the new engine. A switch that doesn't exist in the new library is dropped when you save.
+The switches belong to the library you picked. If you change the **Style Library**, check them again: a switch that doesn't exist in the new library is dropped when you save.
 :::
 
 ## Common questions
@@ -80,8 +82,8 @@ It is shown for FooTable tables only. DataTables tables have one set of styles a
 It exists only on DataTables tables. FooTable tables have **Hide Horizontal Borders** and **Hide Vertical Borders** instead.
 == My border color doesn't show.
 A border color only shows when the table has borders. Turn on **Bordered Table**, then set the color in [Table Colors](/guide/styling-design/table-color-settings).
-== Why did my table look different after I changed the library or engine?
-Each library and engine has its own styles, and the switches you set for one are not carried over to the other. Open **Style** again and set the switches you want.
+== Why did my table look different after I changed the library?
+Each library has its own styles and its own list of switches. Open **Style** again and set the switches you want.
 :::
 
 ## Related
