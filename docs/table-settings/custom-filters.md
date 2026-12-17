@@ -89,12 +89,26 @@ To let visitors filter a price list by range, the price column must be a **Numbe
 
 The layout settings appear below the list once the table has at least one filter:
 
-- **Show Filters**: **Inline** (side by side in one line) or **In Columns** (a grid). With **In Columns**, choose **Columns**: 2, 3 or 4.
+- **Filter Layout**: how visitors see the filters.
+  - **Classic** (default): every filter shows as a field above the table.
+  - **Filter bar**: a compact row with the search box and one button per filter. See below.
+- **Show Filters** (**Classic** only): **Inline** (side by side in one line) or **In Columns** (a grid). With **In Columns**, choose **Columns**: 2, 3 or 4.
 - **Progressive Filters**: each filter only offers options that still have matching rows, based on what the visitor picked in the other filters.
 
 ![Layout card with filter display options](/images/table-settings/custom-filters/3.-Layout-Card-With-Filter-Display-Options.webp)
 
 The layout saves with the **Save** button at the top of the editor.
+
+### Filter bar
+
+Choose **Filter bar** when you have several filters and want to save space. Each filter is a button that opens a small panel with its choices. Under the bar, visitors see:
+
+- **A chip for every active filter**, with an × to remove it, and **Clear all**.
+- **A result count**, for example "12 of 48 results".
+
+Lists with many choices also get a **Find…** box. It works on both table engines, and tables you already have stay on **Classic** until you change them.
+
+![A table on the site with the filter bar, an active filter chip and the result count](/images/table-settings/custom-filters/5.-Filter-Bar-On-The-Site.webp)
 
 ## Related
 

@@ -1,11 +1,11 @@
 ---
 title: "Add a Table to Your Site"
-description: "Embed a table on any page or post with its shortcode, the Ninja Tables block, the classic editor button or a page builder, and preview it first."
+description: "Embed a table on any page or post with its shortcode, the Ninja Tables block, the Elementor widget, the classic editor button or another page builder, and preview it first."
 ---
 
 # Add a Table to Your Site
 
-Every table has a **shortcode**, and that shortcode is how a table appears on your site. You can paste it yourself, or insert it with the **Ninja Tables** block in the block editor or the button in the classic editor. A table can be placed on as many pages as you like, but only a **published** table shows to visitors.
+Every table has a **shortcode**, and that shortcode is how a table appears on your site. You can paste it yourself, or insert it with the **Ninja Tables** block, the **Elementor** widget or the button in the classic editor. A table can be placed on as many pages as you like, but only a **published** table shows to visitors.
 
 ## Copy the shortcode
 
@@ -67,7 +67,7 @@ The settings in the block sidebar are saved to the **table itself**, not to this
   - **Enable Row Details Modal**: opens a row's full details in a popup.
   - **Hide All Borders**.
   - **Hide empty items on responsive breakdown** (Pro) and **Hide Labels on responsive breakdown** (Pro).
-- **Stackable Table Configuration**: **Enable Stackable Table** shows rows as cards. When on, choose **Target Devices** (**Mobile**, **Tablet**, **Laptop**, **Large Devices (iMac)**) and **Stacked Appearance** (**Hide column headings**, **Hide internal borders**). See [Stackable Table](/guide/responsive-design/stackable-table).
+- **Small-Screen Layout**: turn on **Enable Small-Screen Layout** and pick a **Layout**, **Stack** (rows as cards) or **Flip** (rows become columns). Then choose **Target Devices** (**Mobile**, **Tablet**, **Laptop**, **Large Devices (iMac)**) and **Stacked Appearance** (**Hide column headings**, **Hide internal borders**). **Stacked Appearance** is for **Stack** only. See [Responsive & Stackable Table](/guide/responsive-design/stackable-table).
 
 ### Colors tab (Pro)
 
@@ -93,6 +93,8 @@ Without Pro, the tab shows the notice **Color customization is a PRO feature** a
   - **Created at**: **Sort Type** is **Newest First** or **Oldest First**. Shown only for tables that can sort by creation time.
   - **By Column**: pick the **Column** and the **Sort Order** (**Ascending** or **Descending**).
   - **Manual Sort**: shown only for tables with manual sorting turned on.
+- **Totals Row** (Pro): turn it on, then pick a total for each number column. See [Totals Row](/guide/styling-design/totals-row).
+- **Row Grouping** (Pro): turn it on, pick a column under **Group by**, and choose whether to **Show Row Count**. See [Row Grouping](/guide/styling-design/row-grouping).
 - **Sticky & Row Details**:
   - **Row Details (Responsive Drawer)** (Pro): **Default**, **Expand First** or **Expand All**.
   - **Toggle Button Position**: **First Column** or **Last Column**, for the + icon of the responsive drawer.
@@ -117,9 +119,27 @@ Without Pro, the tab shows the notice **Color customization is a PRO feature** a
 
 In the classic editor, click the **Add Ninja Tables Shortcode** button in the toolbar. In the **Insert Ninja Tables Shortcode** window, choose a table under **Select a Table to insert** and click **Insert Shortcode**. The shortcode is added at the cursor: `[ninja_tables id="123"]`, or `[ninja_table_builder id="123"]` for a Drag & Drop table. The list includes tables of every status, so check that the table is published.
 
-## Page builders
+## Elementor
 
-Ninja Tables has no dedicated Elementor, Divi, Bricks or Beaver Builder widget. Use your builder's **Shortcode** widget (or a text/HTML widget that runs shortcodes) and paste the table's shortcode into it.
+1. Edit a page with Elementor and search for **Ninja Tables** in the widget panel.
+2. Drag the widget onto the page.
+3. Under **Select a Table**, search by name or ID and pick the table. Only published tables are listed.
+4. Click **Update** or **Publish** to save the page.
+
+![Ninja Tables widget in Elementor with a table selected](/images/wordpress-integration/embed/4.-Ninja-Tables-Widget-In-Elementor.webp)
+
+The widget also shows the table's design settings, so you can style the table without leaving Elementor:
+
+- **Content** tab: **Table Features**, **Pagination**, **Search**, **Sorting**, **Totals & Grouping** (Pro) and **Sticky & Row Details**.
+- **Style** tab: **Styling Library**, **Small-Screen Layout**, **Colors** and **Font & Custom Class**.
+
+::: warning Widget settings change the table everywhere
+Design changes are saved to the **table itself** when you update the page, so they show on every page that uses the table. Only users who can manage Ninja Tables can change them. Drag & Drop tables are designed in their own builder.
+:::
+
+## Other page builders
+
+There is no dedicated widget for Divi, Bricks or Beaver Builder. Use your builder's **Shortcode** widget (or a text/HTML widget that runs shortcodes) and paste the table's shortcode into it.
 
 ## Widgets, templates and other places
 

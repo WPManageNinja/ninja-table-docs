@@ -1,6 +1,6 @@
 ---
 title: "Engine, Rendering & Caching"
-description: "Use the Table Configuration tab to see or switch the table engine, choose Ajax or Legacy rendering, and set up caching so tables load fast."
+description: "Use the Table Configuration tab to see the table engine, choose Ajax or Legacy rendering, and set up caching so tables load fast."
 ---
 
 # Engine, Rendering & Caching
@@ -19,13 +19,7 @@ The **Table Configuration** tab controls how a table loads on your site: which e
 - **FooTable**: the engine most existing tables use. Fully supported, so keep it if your table works well.
 - **DataTables**: faster with large tables, with server-side paging and all the newer features. Best for new tables.
 
-You pick the engine when you create a table. What the tab shows later depends on the table type:
-
-- Tables that keep their own rows (default and uploaded tables) are **locked** to the engine they were created with. The tab shows "Drawn by the FooTable engine" (or DataTables) and a note that the engine is locked.
-- Tables whose rows come from somewhere else (Fluent Forms entries, WP Posts, Custom SQL, FluentCart products) show both engines as cards, so you can switch.
-- Remote CSV and Google Sheets tables keep the engine they were created with (FooTable, or DataTables when they keep a synced copy), and WooCommerce tables are always drawn by FooTable. The tab shows that the engine is locked.
-
-When you pick a different engine, a warning says **Switching engine only moves your data**. Rows and columns are kept, but the table's design (colors, styling and layout) doesn't carry over, so set it up again in **Table Design**.
+You pick the engine when you create a table, and it can't be changed after that. The tab shows which one the table uses, for example "Drawn by the FooTable engine."
 
 See [FooTable or DataTables: Choose an Engine](/guide/creating-tables/choose-table-engine) for a full comparison.
 
